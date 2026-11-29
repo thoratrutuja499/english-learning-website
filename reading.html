@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Improve English reading speed and comprehension with graded articles, instant vocabulary hover tooltips, and comprehension tests.">
+  <title>Reading Practice Lab & Graded Passages | LinguaAI</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LinguaAI Home">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <span>Lingua</span>AI
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="vocabulary.html" class="nav-link">Vocabulary</a>
+        <a href="grammar.html" class="nav-link">Grammar</a>
+        <a href="sentences.html" class="nav-link">Daily Sentences</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="reading.html" class="nav-link active">Reading</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="quiz.html" class="btn btn-primary btn-sm">Quiz Arena</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Header -->
+    <section class="section-sm" style="background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.15) 0%, transparent 70%); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container" style="text-align: center; max-width: 800px; padding-top: 2rem; padding-bottom: 2rem;">
+        <span class="section-tag">Interactive Graded Reading</span>
+        <h1 class="section-title">Reading Comprehension Lab</h1>
+        <p class="section-description">
+          Read real stories and thought-provoking essays. <strong style="color: var(--accent-cyan);">Hover or tap any underlined word</strong> for an instantaneous dictionary definition!
+        </p>
+      </div>
+    </section>
+
+    <!-- Reading Passage 1: Level B1 -->
+    <section class="container section">
+      <div class="card card-highlight" style="padding: 3rem 2.5rem; max-width: 900px; margin: 0 auto;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 1rem;">
+          <div>
+            <span class="badge tag-intermediate" style="margin-bottom: 0.35rem;">Passage 01 · CEFR B1</span>
+            <h2 style="font-size: 1.85rem; color: #ffffff;">The Global Ritual of the Morning Coffee</h2>
+          </div>
+          <div style="font-size: 0.8125rem; color: var(--text-dim);">
+            ⏱️ 3 Min Read · 320 Words
+          </div>
+        </div>
+
+        <!-- Story Content with Hover Tooltips -->
+        <article style="font-size: 1.0625rem; line-height: 1.85; color: var(--text-secondary); margin-bottom: 2.5rem;">
+          <p style="margin-bottom: 1.25rem;">
+            Across bustling metropolitan capitals and quiet countryside hamlets, coffee has evolved into a 
+            <span class="tooltip-term">ubiquitous<span class="tooltip-box"><strong>Ubiquitous (adj):</strong> Present, appearing, or found everywhere simultaneously.</span></span> 
+            morning ritual. Whether it is an espresso consumed while standing at an Italian bar, or a slow pour-over brewed in a Tokyo cafe, coffee represents far more than simple caffeine intake. It is an intentional 
+            <span class="tooltip-term">sanctuary<span class="tooltip-box"><strong>Sanctuary (noun):</strong> A place or moment of refuge, safety, and quiet retreat.</span></span> 
+            of focus before the noise of the day begins.
+          </p>
+
+          <p style="margin-bottom: 1.25rem;">
+            In Ethiopia, regarded as the biological birthplace of the Arabica coffee plant, the coffee ceremony remains a deep 
+            <span class="tooltip-term">communal<span class="tooltip-box"><strong>Communal (adj):</strong> Shared by all members of a community; collective.</span></span> 
+            tradition. Green beans are roasted fresh over hot coals, their fragrant 
+            <span class="tooltip-term">aroma<span class="tooltip-box"><strong>Aroma (noun):</strong> A distinctive, pleasant, and savory smell.</span></span> 
+            wafting through the home, before being ground by hand and brewed inside a clay pot known as a <em>jebena</em>. It is an unhurried experience that encourages extended conversation and storytelling.
+          </p>
+
+          <p>
+            Modern neuroscience shows that drinking coffee with a mindful pause boosts cognitive function and emotional well-being. Far from being a rushed habit, taking five minutes to savor your cup provides an 
+            <span class="tooltip-term">invigorating<span class="tooltip-box"><strong>Invigorating (adj):</strong> Making one feel full of fresh energy, strength, and life.</span></span> 
+            reset for your mental bandwidth.
+          </p>
+        </article>
+
+        <!-- Comprehension Check (Accordion) -->
+        <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border-medium); border-radius: var(--radius-md); padding: 1.5rem;">
+          <h4 style="font-size: 1rem; color: #ffffff; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+            <span>❓</span> Comprehension Check: Test What You Retained
+          </h4>
+
+          <div style="margin-bottom: 1rem;">
+            <p style="font-size: 0.9375rem; color: var(--text-main); font-weight: 600; margin-bottom: 0.5rem;">
+              1. According to the article, why is the Ethiopian coffee ceremony unique?
+            </p>
+            <details class="accordion-item" style="margin-bottom: 0;">
+              <summary class="accordion-header" style="padding: 0.75rem 1rem; font-size: 0.875rem; color: var(--accent-cyan);">
+                <span>Reveal Answer & Explanation</span>
+                <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </summary>
+              <div class="accordion-body" style="font-size: 0.875rem;">
+                ✅ <strong>Answer:</strong> It is an unhurried, communal social ritual where beans are roasted fresh over coals and brewed in a clay <em>jebena</em>, encouraging storytelling and connection.
+              </div>
+            </details>
+          </div>
+
+          <div>
+            <p style="font-size: 0.9375rem; color: var(--text-main); font-weight: 600; margin-bottom: 0.5rem;">
+              2. What is the meaning of the word "invigorating" in the final paragraph?
+            </p>
+            <details class="accordion-item" style="margin-bottom: 0;">
+              <summary class="accordion-header" style="padding: 0.75rem 1rem; font-size: 0.875rem; color: var(--accent-cyan);">
+                <span>Reveal Answer & Explanation</span>
+                <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </summary>
+              <div class="accordion-body" style="font-size: 0.875rem;">
+                ✅ <strong>Answer:</strong> Making one feel energized, revitalized, and mentally alert.
+              </div>
+            </details>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reading Passage 2: Level B2/C1 -->
+    <section class="section" style="background: rgba(15, 23, 42, 0.4); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="card card-highlight" style="padding: 3rem 2.5rem; max-width: 900px; margin: 0 auto;">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 1rem;">
+            <div>
+              <span class="badge tag-advanced" style="margin-bottom: 0.35rem;">Passage 02 · CEFR B2/C1</span>
+              <h2 style="font-size: 1.85rem; color: #ffffff;">How AI is Reshaping Language Fluency</h2>
+            </div>
+            <div style="font-size: 0.8125rem; color: var(--text-dim);">
+              ⏱️ 4 Min Read · 380 Words
+            </div>
+          </div>
+
+          <!-- Story Content with Hover Tooltips -->
+          <article style="font-size: 1.0625rem; line-height: 1.85; color: var(--text-secondary); margin-bottom: 2.5rem;">
+            <p style="margin-bottom: 1.25rem;">
+              The advent of artificial intelligence in linguistic pedagogy marks an unprecedented 
+              <span class="tooltip-term">paradigm shift<span class="tooltip-box"><strong>Paradigm shift (noun):</strong> A fundamental change in approach or underlying assumptions.</span></span>. 
+              Historically, achieving high proficiency in English required either expensive private tutoring or complete physical immersion in an anglophone nation. Today, interactive adaptive platforms are 
+              <span class="tooltip-term">democratizing<span class="tooltip-box"><strong>Democratizing (verb):</strong> Making something accessible to everyone on equal terms.</span></span> 
+              fluency across every continent.
+            </p>
+
+            <p style="margin-bottom: 1.25rem;">
+              Crucially, modern AI tools eliminate the affective barrier — the crippling anxiety and self-doubt that prevent ESL students from speaking aloud. Learners can practice 
+              <span class="tooltip-term">nuanced<span class="tooltip-box"><strong>Nuanced (adj):</strong> Characterized by subtle distinctions and fine shades of meaning.</span></span> 
+              interview scenarios, receive real-time syntactic corrections, and rehearse phonetics without the fear of social embarrassment. This psychological comfort drastically increases trial frequency, the golden metric of retention.
+            </p>
+
+            <p>
+              Yet, technology does not replace the human soul of conversation. Rather, it serves as an accelerator, freeing students from rote drill work so they can engage with genuine human communities with 
+              <span class="tooltip-term">unassailable<span class="tooltip-box"><strong>Unassailable (adj):</strong> Unable to be attacked, questioned, or defeated.</span></span> 
+              confidence and eloquence.
+            </p>
+          </article>
+
+          <!-- Comprehension Check -->
+          <div style="background: rgba(15, 23, 42, 0.7); border: 1px solid var(--border-medium); border-radius: var(--radius-md); padding: 1.5rem;">
+            <h4 style="font-size: 1rem; color: #ffffff; margin-bottom: 1rem; display: flex; align-items: center; gap: 0.5rem;">
+              <span>❓</span> Advanced Comprehension Challenge
+            </h4>
+
+            <div>
+              <p style="font-size: 0.9375rem; color: var(--text-main); font-weight: 600; margin-bottom: 0.5rem;">
+                What is the "affective barrier" described in the passage?
+              </p>
+              <details class="accordion-item" style="margin-bottom: 0;">
+                <summary class="accordion-header" style="padding: 0.75rem 1rem; font-size: 0.875rem; color: var(--accent-cyan);">
+                  <span>Reveal Answer & Explanation</span>
+                  <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+                </summary>
+                <div class="accordion-body" style="font-size: 0.875rem;">
+                  ✅ <strong>Answer:</strong> The psychological fear, nervousness, and anxiety that inhibits students from trying to speak, which AI helps lower by providing a private, non-judgmental practice sandbox.
+                </div>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reading Tactics -->
+    <section class="container section">
+      <div class="section-header">
+        <span class="section-tag">Study Strategies</span>
+        <h2 class="section-title">The 3 Master Reading Techniques</h2>
+        <p class="section-description">
+          Adjust your reading style depending on whether you need quick facts or deep vocabulary mastery.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-icon cyan">⚡</div>
+          <h3 class="card-title">Skimming</h3>
+          <p class="card-desc">
+            Reading headings, topic sentences, and summaries quickly to understand the overall thesis in under 60 seconds.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon purple">🎯</div>
+          <h3 class="card-title">Scanning</h3>
+          <p class="card-desc">
+            Searching specifically for numbers, dates, keywords, or answers to test questions without reading full paragraphs.
+          </p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon emerald">📖</div>
+          <h3 class="card-title">Extensive Reading</h3>
+          <p class="card-desc">
+            Reading for pure pleasure at a comfortable difficulty level where you understand 95%+ of words without a dictionary.
+          </p>
+        </div>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="quiz.html" class="btn btn-primary btn-lg">Ready for the Quiz Arena? Start Now &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <span>Lingua</span>AI
+          </a>
+          <p>
+            An ultra-modern, student-friendly AI English learning ecosystem crafted with clean HTML5 & CSS3. Helping global students build confident English fluency.
+          </p>
+          <div class="footer-badge">
+            <span class="footer-badge-dot"></span> 100% Pure HTML5 & CSS3 Platform
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Study Labs</h4>
+          <div class="footer-links">
+            <a href="vocabulary.html">Vocabulary Flashcards</a>
+            <a href="grammar.html">Grammar Studio</a>
+            <a href="sentences.html">Daily Sentences</a>
+            <a href="speaking.html">Speaking Practice</a>
+            <a href="reading.html">Reading Room</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Tools & Tests</h4>
+          <div class="footer-links">
+            <a href="quiz.html">Interactive Quiz</a>
+            <a href="progress.html">Study Streak Tracker</a>
+            <a href="about.html">CEFR Framework (A1-C2)</a>
+            <a href="about.html#methodology">AI Study Methodology</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Platform & Help</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Support</a>
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#community">Student Community</a>
+            <a href="index.html">Return to Top</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 LinguaAI English Learning. Built with pure HTML & CSS for students worldwide.</div>
+        <div class="footer-chips">
+          <span class="cefr-chip">A1 Beginner</span>
+          <span class="cefr-chip">A2 Elementary</span>
+          <span class="cefr-chip">B1 Intermediate</span>
+          <span class="cefr-chip">B2 Upper</span>
+          <span class="cefr-chip">C1 Advanced</span>
+          <span class="cefr-chip">C2 Mastery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

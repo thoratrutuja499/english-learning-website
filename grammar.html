@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master English grammar with clear visual tense charts, wrong vs right mistake comparisons, parts of speech cheat sheets, and conditional rules.">
+  <title>Grammar Studio & Visual Tense Matrix | LinguaAI</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LinguaAI Home">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <span>Lingua</span>AI
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="vocabulary.html" class="nav-link">Vocabulary</a>
+        <a href="grammar.html" class="nav-link active">Grammar</a>
+        <a href="sentences.html" class="nav-link">Daily Sentences</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="reading.html" class="nav-link">Reading</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="quiz.html" class="btn btn-primary btn-sm">Grammar Quiz</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Header -->
+    <section class="section-sm" style="background: radial-gradient(circle at 50% 0%, rgba(168, 85, 247, 0.15) 0%, transparent 70%); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container" style="text-align: center; max-width: 800px; padding-top: 2rem; padding-bottom: 2rem;">
+        <span class="section-tag">Clarity & Structure</span>
+        <h1 class="section-title">English Grammar Studio</h1>
+        <p class="section-description">
+          Grammar is simply the blueprint of thought. Master formulas, understand the 12 tenses, and eliminate recurring ESL errors once and for all.
+        </p>
+      </div>
+    </section>
+
+    <!-- 12 Tenses Visual Matrix -->
+    <section class="container section">
+      <div class="section-header">
+        <span class="section-tag">Timeline Architecture</span>
+        <h2 class="section-title">The Complete 12 Tense Matrix</h2>
+        <p class="section-description">
+          Every English sentence is anchored in Time (Past, Present, Future) and Aspect (Simple, Continuous, Perfect, Perfect Continuous).
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <!-- Present Tenses Column -->
+        <div class="card" style="border-top: 3px solid var(--accent-cyan);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <h3 style="font-size: 1.25rem; color: #ffffff;">Present Tenses</h3>
+            <span class="badge badge-cyan">NOW</span>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Simple Present</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-cyan); margin: 0.2rem 0;">Subject + V1 (s/es)</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"I practice English every morning."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Present Continuous</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-cyan); margin: 0.2rem 0;">Subject + am/is/are + V-ing</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"She is studying grammar right now."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Present Perfect</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-cyan); margin: 0.2rem 0;">Subject + have/has + V3</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"They have visited London twice."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Present Perfect Continuous</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-cyan); margin: 0.2rem 0;">Subject + have/has + been + V-ing</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"I have been learning English for 2 years."</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Past Tenses Column -->
+        <div class="card" style="border-top: 3px solid var(--primary-light);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <h3 style="font-size: 1.25rem; color: #ffffff;">Past Tenses</h3>
+            <span class="badge badge-primary">BEFORE</span>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Simple Past</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--primary-light); margin: 0.2rem 0;">Subject + V2 (ed / irregular)</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"She called me yesterday afternoon."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Past Continuous</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--primary-light); margin: 0.2rem 0;">Subject + was/were + V-ing</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"We were sleeping when the bell rang."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Past Perfect</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--primary-light); margin: 0.2rem 0;">Subject + had + V3</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"The train had left before we arrived."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Past Perfect Continuous</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--primary-light); margin: 0.2rem 0;">Subject + had + been + V-ing</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"He had been driving for 4 hours."</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Future Tenses Column -->
+        <div class="card" style="border-top: 3px solid var(--accent-purple);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <h3 style="font-size: 1.25rem; color: #ffffff;">Future Tenses</h3>
+            <span class="badge badge-purple">LATER</span>
+          </div>
+
+          <div style="display: flex; flex-direction: column; gap: 1rem;">
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Simple Future</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-purple); margin: 0.2rem 0;">Subject + will + V1 (base)</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"I will achieve C1 fluency by December."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Future Continuous</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-purple); margin: 0.2rem 0;">Subject + will be + V-ing</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"This time tomorrow, I will be flying."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Future Perfect</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-purple); margin: 0.2rem 0;">Subject + will have + V3</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"By 2027, she will have graduated."</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div style="font-weight: 700; font-size: 0.9375rem; color: #ffffff;">Future Perfect Continuous</div>
+              <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--accent-purple); margin: 0.2rem 0;">Subject + will have been + V-ing</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">"We will have been living here 10 years."</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wrong vs Right Studio -->
+    <section class="section" style="background: rgba(15, 23, 42, 0.4); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Error Neutralization</span>
+          <h2 class="section-title">Common Mistakes vs. Natural English</h2>
+          <p class="section-description">
+            See the exact errors non-native speakers frequently make, and understand the logic behind the correction.
+          </p>
+        </div>
+
+        <div class="grid grid-2">
+          <!-- Card 1 -->
+          <div class="mistake-card">
+            <div class="mistake-box wrong">
+              <div class="mistake-label">✕ Common ESL Error</div>
+              <div class="mistake-text">"He don't know the answer."</div>
+            </div>
+            <div class="mistake-box correct">
+              <div class="mistake-label">✓ Correct Native English</div>
+              <div class="mistake-text">"He doesn't know the answer."</div>
+            </div>
+            <div class="mistake-explanation">
+              💡 <strong>Rule:</strong> Third-person singular subjects (<em>he, she, it</em>) take the auxiliary verb <strong>doesn't</strong> in simple present negatives, never <em>don't</em>.
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="mistake-card">
+            <div class="mistake-box wrong">
+              <div class="mistake-label">✕ Common ESL Error</div>
+              <div class="mistake-text">"I look forward to meet you."</div>
+            </div>
+            <div class="mistake-box correct">
+              <div class="mistake-label">✓ Correct Native English</div>
+              <div class="mistake-text">"I look forward to meeting you."</div>
+            </div>
+            <div class="mistake-explanation">
+              💡 <strong>Rule:</strong> In the phrasal verb <em>"look forward to"</em>, the word 'to' is a <strong>preposition</strong>, not an infinitive marker. Prepositions must be followed by a noun or gerund (<em>-ing</em>).
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="mistake-card">
+            <div class="mistake-box wrong">
+              <div class="mistake-label">✕ Common ESL Error</div>
+              <div class="mistake-text">"I live here since five years."</div>
+            </div>
+            <div class="mistake-box correct">
+              <div class="mistake-label">✓ Correct Native English</div>
+              <div class="mistake-text">"I have lived here for five years."</div>
+            </div>
+            <div class="mistake-explanation">
+              💡 <strong>Rule:</strong> When an action began in the past and continues into the present, use <strong>Present Perfect</strong>. Use <strong>for</strong> with duration (five years) and <strong>since</strong> with a specific start point (since 2021).
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="mistake-card">
+            <div class="mistake-box wrong">
+              <div class="mistake-label">✕ Common ESL Error</div>
+              <div class="mistake-text">"I am agree with your proposal."</div>
+            </div>
+            <div class="mistake-box correct">
+              <div class="mistake-label">✓ Correct Native English</div>
+              <div class="mistake-text">"I agree with your proposal."</div>
+            </div>
+            <div class="mistake-explanation">
+              💡 <strong>Rule:</strong> In English, <strong>agree</strong> is a verb, not an adjective. You don't need the verb 'to be'. Simply say <em>"I agree"</em> or <em>"I don't agree"</em>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conditionals & Syntax Rules (Accordion) -->
+    <section class="container section">
+      <div class="section-header">
+        <span class="section-tag">Advanced Syntax</span>
+        <h2 class="section-title">The 4 English Conditionals (If-Clauses)</h2>
+        <p class="section-description">
+          Click any condition below to reveal the formula, probability, and practical conversational examples.
+        </p>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto;">
+        <details class="accordion-item" open>
+          <summary class="accordion-header">
+            <span>🟢 Zero Conditional: Universal Facts & Scientific Truths</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            <div style="font-family: var(--font-mono); color: var(--accent-cyan); margin-bottom: 0.5rem; font-size: 0.875rem;">
+              Formula: If + Present Simple, ... Present Simple
+            </div>
+            <p>Used for scientific laws, automated reactions, and general truths that happen 100% of the time.</p>
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 0.75rem 1rem; border-radius: var(--radius-sm); margin-top: 0.5rem;">
+              💬 <em>"If you heat water to 100°C, it boils."</em>
+            </div>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">
+            <span>🔵 First Conditional: Real & Probable Future Scenarios</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            <div style="font-family: var(--font-mono); color: var(--primary-light); margin-bottom: 0.5rem; font-size: 0.875rem;">
+              Formula: If + Present Simple, ... will + Base Verb
+            </div>
+            <p>Used for likely real-world situations and realistic predictions about the future.</p>
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 0.75rem 1rem; border-radius: var(--radius-sm); margin-top: 0.5rem;">
+              💬 <em>"If you practice 20 minutes every day, you will achieve your target score."</em>
+            </div>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">
+            <span>🟣 Second Conditional: Unreal, Hypothetical or Imagined Present</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            <div style="font-family: var(--font-mono); color: var(--accent-purple); margin-bottom: 0.5rem; font-size: 0.875rem;">
+              Formula: If + Past Simple, ... would + Base Verb
+            </div>
+            <p>Used for daydreaming, hypothetical dilemmas, and unlikely imaginary scenarios in the present or future.</p>
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 0.75rem 1rem; border-radius: var(--radius-sm); margin-top: 0.5rem;">
+              💬 <em>"If I had a million dollars, I would travel the entire world."</em>
+            </div>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">
+            <span>🟠 Third Conditional: Past Regrets & Alternate Histories</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            <div style="font-family: var(--font-mono); color: var(--accent-amber); margin-bottom: 0.5rem; font-size: 0.875rem;">
+              Formula: If + Past Perfect, ... would have + Past Participle (V3)
+            </div>
+            <p>Used to talk about a situation that did NOT happen in the past and its imagined outcome (pure regret or relief).</p>
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 0.75rem 1rem; border-radius: var(--radius-sm); margin-top: 0.5rem;">
+              💬 <em>"If I had set an alarm, I wouldn't have missed my morning flight."</em>
+            </div>
+          </div>
+        </details>
+      </div>
+
+      <div style="text-align: center; margin-top: 3rem;">
+        <a href="quiz.html" class="btn btn-primary btn-lg">Test Your Grammar Mastery in Quiz &rarr;</a>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <span>Lingua</span>AI
+          </a>
+          <p>
+            An ultra-modern, student-friendly AI English learning ecosystem crafted with clean HTML5 & CSS3. Helping global students build confident English fluency.
+          </p>
+          <div class="footer-badge">
+            <span class="footer-badge-dot"></span> 100% Pure HTML5 & CSS3 Platform
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Study Labs</h4>
+          <div class="footer-links">
+            <a href="vocabulary.html">Vocabulary Flashcards</a>
+            <a href="grammar.html">Grammar Studio</a>
+            <a href="sentences.html">Daily Sentences</a>
+            <a href="speaking.html">Speaking Practice</a>
+            <a href="reading.html">Reading Room</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Tools & Tests</h4>
+          <div class="footer-links">
+            <a href="quiz.html">Interactive Quiz</a>
+            <a href="progress.html">Study Streak Tracker</a>
+            <a href="about.html">CEFR Framework (A1-C2)</a>
+            <a href="about.html#methodology">AI Study Methodology</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Platform & Help</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Support</a>
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#community">Student Community</a>
+            <a href="index.html">Return to Top</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 LinguaAI English Learning. Built with pure HTML & CSS for students worldwide.</div>
+        <div class="footer-chips">
+          <span class="cefr-chip">A1 Beginner</span>
+          <span class="cefr-chip">A2 Elementary</span>
+          <span class="cefr-chip">B1 Intermediate</span>
+          <span class="cefr-chip">B2 Upper</span>
+          <span class="cefr-chip">C1 Advanced</span>
+          <span class="cefr-chip">C2 Mastery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

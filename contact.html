@@ -1,0 +1,350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get in touch with LinguaAI English educators, join global student study groups, and find answers to frequently asked questions about English fluency.">
+  <title>Contact & Student Community Hub | LinguaAI</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LinguaAI Home">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <span>Lingua</span>AI
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="vocabulary.html" class="nav-link">Vocabulary</a>
+        <a href="grammar.html" class="nav-link">Grammar</a>
+        <a href="sentences.html" class="nav-link">Daily Sentences</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="reading.html" class="nav-link">Reading</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="quiz.html" class="btn btn-primary btn-sm">Start Learning</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Header -->
+    <section class="section-sm" style="background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.15) 0%, transparent 70%); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container" style="text-align: center; max-width: 800px; padding-top: 2rem; padding-bottom: 2rem;">
+        <span class="section-tag">Support & Connection</span>
+        <h1 class="section-title">Contact & Student Community</h1>
+        <p class="section-description">
+          Have questions about your learning roadmap, need personalized study advice, or want to join our global student conversation circles? We are here for you.
+        </p>
+      </div>
+    </section>
+
+    <!-- Contact Form & Direct Support Info -->
+    <section class="container section">
+      <div class="grid grid-2" style="gap: 3.5rem; align-items: flex-start;">
+        
+        <!-- Modern Contact Form -->
+        <div class="card card-highlight" style="padding: 2.5rem;">
+          <h2 style="font-size: 1.65rem; color: #ffffff; margin-bottom: 0.5rem;">Send a Study Inquiry</h2>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 2rem;">
+            Fill out your details below and an English pedagogy advisor will respond within 24 hours.
+          </p>
+
+          <form action="#" method="get" onsubmit="alert('Thank you! Your study inquiry has been recorded.'); return false;">
+            <div class="grid grid-2" style="gap: 1rem; margin-bottom: 0;">
+              <div class="form-group">
+                <label for="student-name" class="form-label">Full Name</label>
+                <input type="text" id="student-name" class="form-input" placeholder="e.g. Alex Johnson" required>
+              </div>
+
+              <div class="form-group">
+                <label for="student-email" class="form-label">Email Address</label>
+                <input type="email" id="student-email" class="form-input" placeholder="alex@example.com" required>
+              </div>
+            </div>
+
+            <div class="grid grid-2" style="gap: 1rem; margin-bottom: 0;">
+              <div class="form-group">
+                <label for="current-level" class="form-label">Current English Level</label>
+                <select id="current-level" class="form-select">
+                  <option value="a1">A1 - Complete Beginner</option>
+                  <option value="a2">A2 - Elementary</option>
+                  <option value="b1" selected>B1 - Intermediate</option>
+                  <option value="b2">B2 - Upper Intermediate</option>
+                  <option value="c1">C1 - Advanced</option>
+                  <option value="c2">C2 - Near-Native Mastery</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="study-goal" class="form-label">Primary Goal</label>
+                <select id="study-goal" class="form-select">
+                  <option value="speaking">Speaking & Pronunciation Confidence</option>
+                  <option value="career">Job Interview & Business English</option>
+                  <option value="exam">IELTS / TOEFL Exam Preparation</option>
+                  <option value="travel">Travel & Daily Conversations</option>
+                  <option value="general">Comprehensive Grammar & Vocab</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="student-message" class="form-label">What is your biggest obstacle in learning English?</label>
+              <textarea id="student-message" class="form-textarea" placeholder="Describe where you feel stuck (e.g., remembering words during conversation, English tenses, hesitation)..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 0.5rem;">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              Submit Learning Inquiry
+            </button>
+          </form>
+        </div>
+
+        <!-- Direct Contact Channels & Benefits -->
+        <div>
+          <span class="badge badge-cyan" style="margin-bottom: 1rem;">Direct Support</span>
+          <h2 style="font-size: 2rem; color: #ffffff; margin-bottom: 1rem;">We're Dedicated to Your Fluency</h2>
+          <p style="color: var(--text-secondary); line-height: 1.7; margin-bottom: 2rem;">
+            Whether you are preparing for an overseas job relocation, striving for an IELTS Band 8, or seeking to converse comfortably on holidays, our academic team provides clear guidance.
+          </p>
+
+          <div style="display: flex; flex-direction: column; gap: 1.25rem;">
+            <!-- Channel 1 -->
+            <div class="card" style="padding: 1.25rem 1.5rem; flex-direction: row; gap: 1rem; align-items: center;">
+              <div class="card-icon cyan" style="margin-bottom: 0; width: 44px; height: 44px; font-size: 1.2rem;">📧</div>
+              <div>
+                <h4 style="font-size: 1rem; margin-bottom: 0.15rem; color: #ffffff;">Email Academic Desk</h4>
+                <div style="font-size: 0.875rem; color: var(--accent-cyan);">academic@lingua-ai.study</div>
+                <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.2rem;">Responses sent within 24 hours Monday–Saturday</div>
+              </div>
+            </div>
+
+            <!-- Channel 2 -->
+            <div class="card" style="padding: 1.25rem 1.5rem; flex-direction: row; gap: 1rem; align-items: center;">
+              <div class="card-icon emerald" style="margin-bottom: 0; width: 44px; height: 44px; font-size: 1.2rem;">💬</div>
+              <div>
+                <h4 style="font-size: 1rem; margin-bottom: 0.15rem; color: #ffffff;">Global Student Community</h4>
+                <div style="font-size: 0.875rem; color: var(--accent-emerald);">community.lingua-ai.study</div>
+                <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.2rem;">Join 15,000+ peers practicing daily conversation scripts</div>
+              </div>
+            </div>
+
+            <!-- Channel 3 -->
+            <div class="card" style="padding: 1.25rem 1.5rem; flex-direction: row; gap: 1rem; align-items: center;">
+              <div class="card-icon purple" style="margin-bottom: 0; width: 44px; height: 44px; font-size: 1.2rem;">📍</div>
+              <div>
+                <h4 style="font-size: 1rem; margin-bottom: 0.15rem; color: #ffffff;">Global Pedagogy Headquarters</h4>
+                <div style="font-size: 0.875rem; color: var(--text-secondary);">Oxford Linguistic Innovation Center, UK</div>
+                <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.2rem;">Coordinating European Language Standards (CEFR)</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Interactive FAQ Accordion -->
+    <section class="section" id="faq" style="background: rgba(15, 23, 42, 0.4); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container" style="max-width: 860px;">
+        <div class="section-header">
+          <span class="section-tag">Instant Clarity</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-description">
+            Everything you need to know about the platform, daily study routines, and overcoming language hurdles.
+          </p>
+        </div>
+
+        <details class="accordion-item" open>
+          <summary class="accordion-header">
+            <span>How much time should I invest each day to see noticeable progress?</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            According to cognitive research, <strong>20 to 30 minutes of focused daily practice</strong> is far more effective than a single 3-hour marathon once a week. Daily exposure stimulates the hippocampus and consolidates neural connections during sleep through the Spaced Repetition effect.
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">
+            <span>Can I really achieve speaking confidence through self-study?</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            Yes! In fact, most speaking anxiety is caused by high-pressure environments. By using our <strong>Speaking Practice Lab</strong> (reading dialogue scripts aloud, repeating minimal phonetic pairs, and reciting tongue twisters), you build the muscular memory in your tongue and lips before you ever speak to a native speaker.
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">
+            <span>How do the CEFR levels translate to IELTS and TOEFL scores?</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            Generally:
+            <ul style="list-style: disc; margin-left: 1.5rem; margin-top: 0.5rem; display: flex; flex-direction: column; gap: 0.35rem;">
+              <li><strong>B1 (Intermediate):</strong> IELTS Band 4.0 – 5.0 | TOEFL iBT 42 – 71</li>
+              <li><strong>B2 (Upper Intermediate):</strong> IELTS Band 5.5 – 6.5 | TOEFL iBT 72 – 94</li>
+              <li><strong>C1 (Advanced):</strong> IELTS Band 7.0 – 8.0 | TOEFL iBT 95 – 114</li>
+              <li><strong>C2 (Mastery):</strong> IELTS Band 8.5 – 9.0 | TOEFL iBT 115 – 120</li>
+            </ul>
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">
+            <span>Why is this entire website created using only HTML and CSS?</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            Pure HTML5 and CSS3 deliver <strong>lightning-fast load times</strong>, zero tracking scripts, complete offline accessibility, and zero battery drain on mobile phones. By leveraging modern CSS capabilities (`:checked`, `:target`, CSS 3D transforms, and grid layouts), we prove that high interactivity does not require heavy, bloated JavaScript frameworks.
+          </div>
+        </details>
+
+        <details class="accordion-item">
+          <summary class="accordion-header">
+            <span>What should I do if I forget words during an English conversation?</span>
+            <svg class="accordion-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </summary>
+          <div class="accordion-body">
+            Use <em>circumlocution</em>! Instead of freezing or translating from your native language, describe the object or concept. For example: if you forget the word <em>"architect"</em>, say <em>"the person who designs buildings and blueprints"</em>. Native speakers do this all the time, and it keeps the conversation moving smoothly.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Community Study Circles -->
+    <section class="container section" id="community">
+      <div class="section-header">
+        <span class="section-tag">Collaborative Learning</span>
+        <h2 class="section-title">Join a Peer Study Circle</h2>
+        <p class="section-description">
+          Language is fundamentally social. Connect with ambitious learners worldwide who share your target CEFR level.
+        </p>
+      </div>
+
+      <div class="grid grid-3">
+        <div class="card">
+          <div class="card-icon cyan">🎙️</div>
+          <span class="badge badge-cyan" style="width: fit-content; margin-bottom: 0.5rem;">Daily Voice</span>
+          <h3 class="card-title">English Speaking Lounge</h3>
+          <p class="card-desc">15-minute daily voice drop-ins where learners practice situational dialogue tracks and accent drills.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon purple">✍️</div>
+          <span class="badge badge-purple" style="width: fit-content; margin-bottom: 0.5rem;">Writing Lab</span>
+          <h3 class="card-title">Essay & Email Feedback</h3>
+          <p class="card-desc">Post your professional emails or IELTS essays and receive syntax critique from advanced C1/C2 mentors.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-icon emerald">🔥</div>
+          <span class="badge badge-emerald" style="width: fit-content; margin-bottom: 0.5rem;">Accountability</span>
+          <h3 class="card-title">Streak Champions</h3>
+          <p class="card-desc">Compete on the weekly habit leaderboard, celebrate daily milestones, and keep your motivation burning.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <span>Lingua</span>AI
+          </a>
+          <p>
+            An ultra-modern, student-friendly AI English learning ecosystem crafted with clean HTML5 & CSS3. Helping global students build confident English fluency.
+          </p>
+          <div class="footer-badge">
+            <span class="footer-badge-dot"></span> 100% Pure HTML5 & CSS3 Platform
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Study Labs</h4>
+          <div class="footer-links">
+            <a href="vocabulary.html">Vocabulary Flashcards</a>
+            <a href="grammar.html">Grammar Studio</a>
+            <a href="sentences.html">Daily Sentences</a>
+            <a href="speaking.html">Speaking Practice</a>
+            <a href="reading.html">Reading Room</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Tools & Tests</h4>
+          <div class="footer-links">
+            <a href="quiz.html">Interactive Quiz</a>
+            <a href="progress.html">Study Streak Tracker</a>
+            <a href="about.html">CEFR Framework (A1-C2)</a>
+            <a href="about.html#methodology">AI Study Methodology</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Platform & Help</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Support</a>
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#community">Student Community</a>
+            <a href="index.html">Return to Top</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 LinguaAI English Learning. Built with pure HTML & CSS for students worldwide.</div>
+        <div class="footer-chips">
+          <span class="cefr-chip">A1 Beginner</span>
+          <span class="cefr-chip">A2 Elementary</span>
+          <span class="cefr-chip">B1 Intermediate</span>
+          <span class="cefr-chip">B2 Upper</span>
+          <span class="cefr-chip">C1 Advanced</span>
+          <span class="cefr-chip">C2 Mastery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

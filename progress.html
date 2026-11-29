@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Track your English study progress, daily streak, CEFR milestone roadmap, skill mastery percentages, and check off daily learning goals.">
+  <title>Study Progress & Fluency Dashboard | LinguaAI</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LinguaAI Home">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <span>Lingua</span>AI
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="vocabulary.html" class="nav-link">Vocabulary</a>
+        <a href="grammar.html" class="nav-link">Grammar</a>
+        <a href="sentences.html" class="nav-link">Daily Sentences</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="reading.html" class="nav-link">Reading</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link active">Progress</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="quiz.html" class="btn btn-primary btn-sm">Practice Now</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Header -->
+    <section class="section-sm" style="background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.15) 0%, transparent 70%); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container" style="text-align: center; max-width: 800px; padding-top: 2rem; padding-bottom: 2rem;">
+        <span class="section-tag">Continuous Growth</span>
+        <h1 class="section-title">Study Progress & Fluency Dashboard</h1>
+        <p class="section-description">
+          Consistency is the secret to natural fluency. Review your active streak, monitor skill proficiency, and check off today's study goals.
+        </p>
+      </div>
+    </section>
+
+    <!-- Top Streak & Overview Stats -->
+    <section class="container" style="margin-top: 3rem;">
+      <div class="grid grid-3">
+        <!-- Streak Card -->
+        <div class="progress-hero-stat">
+          <div class="streak-flame animate-pulse">🔥</div>
+          <div>
+            <span class="badge badge-amber" style="margin-bottom: 0.35rem;">Active Habit</span>
+            <h2 style="font-size: 1.85rem; color: #ffffff; line-height: 1;">7-Day Streak</h2>
+            <p style="font-size: 0.8125rem; color: var(--text-muted); margin-top: 0.25rem;">Best: 21 Days · 14 Days to Next Badge</p>
+          </div>
+        </div>
+
+        <!-- Words Mastered -->
+        <div class="progress-hero-stat">
+          <div class="card-icon cyan" style="margin-bottom: 0; width: 56px; height: 56px; font-size: 1.5rem;">📚</div>
+          <div>
+            <span class="badge badge-cyan" style="margin-bottom: 0.35rem;">Active Vocabulary</span>
+            <h2 style="font-size: 1.85rem; color: #ffffff; line-height: 1;">420 Words</h2>
+            <p style="font-size: 0.8125rem; color: var(--text-muted); margin-top: 0.25rem;">+24 this week · 82% SRS Retention</p>
+          </div>
+        </div>
+
+        <!-- Quiz Accuracy -->
+        <div class="progress-hero-stat">
+          <div class="card-icon emerald" style="margin-bottom: 0; width: 56px; height: 56px; font-size: 1.5rem;">🎯</div>
+          <div>
+            <span class="badge badge-emerald" style="margin-bottom: 0.35rem;">Assessment Score</span>
+            <h2 style="font-size: 1.85rem; color: #ffffff; line-height: 1;">94% Accuracy</h2>
+            <p style="font-size: 0.8125rem; color: var(--text-muted); margin-top: 0.25rem;">Intermediate (B1) Standard Achieved</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7-Day Habit Tracker Calendar -->
+    <section class="container" style="margin-top: 2rem;">
+      <div class="card card-highlight" style="padding: 1.75rem 2rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem; flex-wrap: wrap; gap: 0.5rem;">
+          <h3 style="font-size: 1.15rem; color: #ffffff;">This Week's Activity Consistency</h3>
+          <span style="font-size: 0.8125rem; color: var(--accent-emerald);">● 7 of 7 Days Active (100%)</span>
+        </div>
+
+        <div class="grid" style="grid-template-columns: repeat(7, 1fr); gap: 0.75rem; text-align: center;">
+          <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: var(--radius-md); padding: 0.75rem 0.5rem;">
+            <div style="font-size: 0.75rem; color: var(--text-muted);">MON</div>
+            <div style="font-size: 1.25rem; margin: 0.2rem 0;">✓</div>
+            <div style="font-size: 0.6875rem; color: var(--accent-emerald);">30 min</div>
+          </div>
+
+          <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: var(--radius-md); padding: 0.75rem 0.5rem;">
+            <div style="font-size: 0.75rem; color: var(--text-muted);">TUE</div>
+            <div style="font-size: 1.25rem; margin: 0.2rem 0;">✓</div>
+            <div style="font-size: 0.6875rem; color: var(--accent-emerald);">25 min</div>
+          </div>
+
+          <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: var(--radius-md); padding: 0.75rem 0.5rem;">
+            <div style="font-size: 0.75rem; color: var(--text-muted);">WED</div>
+            <div style="font-size: 1.25rem; margin: 0.2rem 0;">✓</div>
+            <div style="font-size: 0.6875rem; color: var(--accent-emerald);">40 min</div>
+          </div>
+
+          <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: var(--radius-md); padding: 0.75rem 0.5rem;">
+            <div style="font-size: 0.75rem; color: var(--text-muted);">THU</div>
+            <div style="font-size: 1.25rem; margin: 0.2rem 0;">✓</div>
+            <div style="font-size: 0.6875rem; color: var(--accent-emerald);">20 min</div>
+          </div>
+
+          <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: var(--radius-md); padding: 0.75rem 0.5rem;">
+            <div style="font-size: 0.75rem; color: var(--text-muted);">FRI</div>
+            <div style="font-size: 1.25rem; margin: 0.2rem 0;">✓</div>
+            <div style="font-size: 0.6875rem; color: var(--accent-emerald);">35 min</div>
+          </div>
+
+          <div style="background: rgba(16, 185, 129, 0.15); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: var(--radius-md); padding: 0.75rem 0.5rem;">
+            <div style="font-size: 0.75rem; color: var(--text-muted);">SAT</div>
+            <div style="font-size: 1.25rem; margin: 0.2rem 0;">✓</div>
+            <div style="font-size: 0.6875rem; color: var(--accent-emerald);">45 min</div>
+          </div>
+
+          <div style="background: rgba(56, 189, 248, 0.15); border: 1px solid rgba(56, 189, 248, 0.4); border-radius: var(--radius-md); padding: 0.75rem 0.5rem;">
+            <div style="font-size: 0.75rem; color: var(--accent-cyan); font-weight: 700;">TODAY</div>
+            <div style="font-size: 1.25rem; margin: 0.2rem 0;">⚡</div>
+            <div style="font-size: 0.6875rem; color: var(--accent-cyan);">In Progress</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Dashboard Grid: Skills + Daily Checklist -->
+    <section class="container section">
+      <div class="grid grid-2" style="gap: 2.5rem; align-items: flex-start;">
+        
+        <!-- Skill Mastery Bars -->
+        <div class="card">
+          <span class="badge badge-purple" style="width: fit-content; margin-bottom: 0.75rem;">Competency Breakdown</span>
+          <h3 style="font-size: 1.35rem; color: #ffffff; margin-bottom: 1.5rem;">Core Skill Proficiency</h3>
+
+          <!-- Vocabulary Bar -->
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem;">
+              <span>📖 Vocabulary & Collocations</span>
+              <span style="color: var(--accent-cyan);">82%</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill cyan" style="width: 82%;"></div>
+            </div>
+            <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.25rem;">Oxford 3000 words + Idioms</div>
+          </div>
+
+          <!-- Grammar Bar -->
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem;">
+              <span>⚖️ Grammar & Syntax Structure</span>
+              <span style="color: var(--primary-light);">74%</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill" style="width: 74%;"></div>
+            </div>
+            <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.25rem;">12 Tenses, Conditionals & Passive Voice</div>
+          </div>
+
+          <!-- Reading Bar -->
+          <div style="margin-bottom: 1.5rem;">
+            <div style="display: flex; justify-content: space-between; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem;">
+              <span>📰 Reading Comprehension</span>
+              <span style="color: var(--accent-emerald);">88%</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill emerald" style="width: 88%;"></div>
+            </div>
+            <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.25rem;">Graded Passages A2–B2 Completed</div>
+          </div>
+
+          <!-- Speaking & Pronunciation Bar -->
+          <div>
+            <div style="display: flex; justify-content: space-between; font-size: 0.875rem; font-weight: 600; margin-bottom: 0.35rem;">
+              <span>🎙️ Speaking & Phonetics</span>
+              <span style="color: var(--accent-purple);">68%</span>
+            </div>
+            <div class="progress-bar-container">
+              <div class="progress-bar-fill purple" style="width: 68%;"></div>
+            </div>
+            <div style="font-size: 0.75rem; color: var(--text-dim); margin-top: 0.25rem;">IPA sound pairs & Tongue Twisters</div>
+          </div>
+        </div>
+
+        <!-- Interactive Daily Quest Checklist -->
+        <div class="card">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 0.75rem;">
+            <span class="badge badge-cyan">Interactive Quests</span>
+            <span style="font-size: 0.75rem; color: var(--text-dim);">Tap to Check/Uncheck</span>
+          </div>
+          <h3 style="font-size: 1.35rem; color: #ffffff; margin-bottom: 0.5rem;">Today's Study Checklist</h3>
+          <p style="font-size: 0.875rem; color: var(--text-muted); margin-bottom: 1.5rem;">
+            Complete these 5 micro-tasks today to maintain your streak and solidify retention:
+          </p>
+
+          <div style="display: flex; flex-direction: column;">
+            <!-- Quest 1 -->
+            <label class="quest-item">
+              <input type="checkbox" class="quest-checkbox" checked>
+              <span class="quest-text" style="font-size: 0.9375rem;">
+                Flip 5 Vocabulary Flashcards in the Vocab Hub
+              </span>
+            </label>
+
+            <!-- Quest 2 -->
+            <label class="quest-item">
+              <input type="checkbox" class="quest-checkbox" checked>
+              <span class="quest-text" style="font-size: 0.9375rem;">
+                Practice the /θ/ vs /ð/ minimal pair in Speaking Lab
+              </span>
+            </label>
+
+            <!-- Quest 3 -->
+            <label class="quest-item">
+              <input type="checkbox" class="quest-checkbox">
+              <span class="quest-text" style="font-size: 0.9375rem;">
+                Read "The Ritual of Morning Coffee" in Reading Lab
+              </span>
+            </label>
+
+            <!-- Quest 4 -->
+            <label class="quest-item">
+              <input type="checkbox" class="quest-checkbox">
+              <span class="quest-text" style="font-size: 0.9375rem;">
+                Score 4/5 or better in the Interactive Quiz Arena
+              </span>
+            </label>
+
+            <!-- Quest 5 -->
+            <label class="quest-item">
+              <input type="checkbox" class="quest-checkbox">
+              <span class="quest-text" style="font-size: 0.9375rem;">
+                Rehearse 3 Daily Sentences (Ordering in a Cafe)
+              </span>
+            </label>
+          </div>
+
+          <div style="margin-top: 1.25rem; padding: 0.85rem 1rem; background: rgba(99, 102, 241, 0.1); border: 1px solid rgba(99, 102, 241, 0.25); border-radius: var(--radius-sm); font-size: 0.8125rem; color: var(--text-secondary);">
+            💡 <em>Tip: Checking items off stores visual state in real time — pure HTML5 checkbox satisfaction!</em>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- CEFR Milestone Roadmap -->
+    <section class="section" style="background: rgba(15, 23, 42, 0.4); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Long-Term Journey</span>
+          <h2 class="section-title">Your CEFR Milestone Roadmap</h2>
+          <p class="section-description">
+            From your very first words to complete native nuance. You are currently mastering the B1 Threshold stage!
+          </p>
+        </div>
+
+        <div class="roadmap-nodes">
+          <div class="roadmap-node completed">
+            <div class="node-circle">A1</div>
+            <div style="font-size: 0.8125rem; font-weight: 700; color: #ffffff;">Breakthrough</div>
+            <span class="badge badge-emerald" style="font-size: 0.6875rem;">Mastered</span>
+          </div>
+
+          <div class="roadmap-node completed">
+            <div class="node-circle">A2</div>
+            <div style="font-size: 0.8125rem; font-weight: 700; color: #ffffff;">Waystage</div>
+            <span class="badge badge-emerald" style="font-size: 0.6875rem;">Mastered</span>
+          </div>
+
+          <div class="roadmap-node current">
+            <div class="node-circle">B1</div>
+            <div style="font-size: 0.8125rem; font-weight: 700; color: var(--accent-cyan);">Threshold</div>
+            <span class="badge badge-cyan" style="font-size: 0.6875rem;">Current · 85%</span>
+          </div>
+
+          <div class="roadmap-node">
+            <div class="node-circle">B2</div>
+            <div style="font-size: 0.8125rem; font-weight: 700; color: var(--text-muted);">Vantage</div>
+            <span class="badge" style="font-size: 0.6875rem;">Next Milestone</span>
+          </div>
+
+          <div class="roadmap-node">
+            <div class="node-circle">C1</div>
+            <div style="font-size: 0.8125rem; font-weight: 700; color: var(--text-muted);">Effective</div>
+            <span class="badge" style="font-size: 0.6875rem;">Locked</span>
+          </div>
+
+          <div class="roadmap-node">
+            <div class="node-circle">C2</div>
+            <div style="font-size: 0.8125rem; font-weight: 700; color: var(--text-muted);">Mastery</div>
+            <span class="badge" style="font-size: 0.6875rem;">Goal</span>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 3rem;">
+          <a href="vocabulary.html" class="btn btn-primary btn-lg">Continue B1 Study in Vocabulary &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <span>Lingua</span>AI
+          </a>
+          <p>
+            An ultra-modern, student-friendly AI English learning ecosystem crafted with clean HTML5 & CSS3. Helping global students build confident English fluency.
+          </p>
+          <div class="footer-badge">
+            <span class="footer-badge-dot"></span> 100% Pure HTML5 & CSS3 Platform
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Study Labs</h4>
+          <div class="footer-links">
+            <a href="vocabulary.html">Vocabulary Flashcards</a>
+            <a href="grammar.html">Grammar Studio</a>
+            <a href="sentences.html">Daily Sentences</a>
+            <a href="speaking.html">Speaking Practice</a>
+            <a href="reading.html">Reading Room</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Tools & Tests</h4>
+          <div class="footer-links">
+            <a href="quiz.html">Interactive Quiz</a>
+            <a href="progress.html">Study Streak Tracker</a>
+            <a href="about.html">CEFR Framework (A1-C2)</a>
+            <a href="about.html#methodology">AI Study Methodology</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Platform & Help</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Support</a>
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#community">Student Community</a>
+            <a href="index.html">Return to Top</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 LinguaAI English Learning. Built with pure HTML & CSS for students worldwide.</div>
+        <div class="footer-chips">
+          <span class="cefr-chip">A1 Beginner</span>
+          <span class="cefr-chip">A2 Elementary</span>
+          <span class="cefr-chip">B1 Intermediate</span>
+          <span class="cefr-chip">B2 Upper</span>
+          <span class="cefr-chip">C1 Advanced</span>
+          <span class="cefr-chip">C2 Mastery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

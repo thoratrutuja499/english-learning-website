@@ -1,0 +1,836 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master high-frequency English vocabulary with interactive 3D flip flashcards, category filters, phonetics, idioms, and Oxford 3000 words.">
+  <title>Interactive Vocabulary Flashcards & Words | LinguaAI</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LinguaAI Home">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <span>Lingua</span>AI
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="vocabulary.html" class="nav-link active">Vocabulary</a>
+        <a href="grammar.html" class="nav-link">Grammar</a>
+        <a href="sentences.html" class="nav-link">Daily Sentences</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="reading.html" class="nav-link">Reading</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="quiz.html" class="btn btn-primary btn-sm">Quiz This Vocab</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Header -->
+    <section class="section-sm" style="background: radial-gradient(circle at 50% 0%, rgba(56, 189, 248, 0.15) 0%, transparent 70%); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container" style="text-align: center; max-width: 800px; padding-top: 2rem; padding-bottom: 2rem;">
+        <span class="section-tag">Interactive Flashcards</span>
+        <h1 class="section-title">Vocabulary & Lexical Studio</h1>
+        <p class="section-description">
+          Build active recall retention. Hover or tap any flashcard to flip between phonetics, definitions, real examples, and mnemonic memory hooks.
+        </p>
+      </div>
+    </section>
+
+    <!-- Word of the Day Spotlight -->
+    <section class="container" style="margin-top: 3rem; margin-bottom: 2.5rem;">
+      <div class="card card-highlight" style="padding: 2.5rem; position: relative;">
+        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1rem;">
+          <div>
+            <span class="badge badge-amber" style="margin-bottom: 0.75rem;">⭐ Featured Word of the Day</span>
+            <h2 style="font-size: 2.25rem; color: #ffffff; margin-bottom: 0.25rem;">
+              Resilient <span style="font-size: 1rem; font-weight: normal; color: var(--text-muted);">(adjective)</span>
+            </h2>
+            <div style="font-family: var(--font-mono); color: var(--accent-cyan); font-size: 0.9375rem; margin-bottom: 1rem;">
+              IPA: /rɪˈzɪl.jənt/ · Syllables: re-sil-ient
+            </div>
+          </div>
+          <div style="display: flex; gap: 0.5rem;">
+            <span class="badge badge-cyan">B2 Level</span>
+            <span class="badge badge-purple">High Frequency</span>
+          </div>
+        </div>
+
+        <div class="grid grid-2" style="margin-top: 1rem; gap: 1.5rem; align-items: center;">
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-subtle);">
+            <h4 style="font-size: 0.8125rem; text-transform: uppercase; color: var(--text-dim); margin-bottom: 0.35rem;">Meaning</h4>
+            <p style="color: var(--text-main); font-size: 1rem;">
+              Able to withstand or recover quickly from difficult conditions, failures, or emotional stress.
+            </p>
+            <div style="margin-top: 0.75rem; font-style: italic; color: var(--text-secondary); font-size: 0.9375rem;">
+              "Students who remain resilient through learning setbacks achieve natural fluency faster."
+            </div>
+          </div>
+
+          <div style="background: rgba(15, 23, 42, 0.6); padding: 1.25rem; border-radius: var(--radius-md); border: 1px solid var(--border-subtle);">
+            <h4 style="font-size: 0.8125rem; text-transform: uppercase; color: var(--text-dim); margin-bottom: 0.35rem;">Mnemonic & Synonyms</h4>
+            <p style="color: var(--accent-amber); font-size: 0.875rem; margin-bottom: 0.5rem;">
+              💡 <em>Memory Hook: Imagine a spring that bounces back no matter how hard you push it down!</em>
+            </p>
+            <div style="display: flex; gap: 0.5rem; flex-wrap: wrap;">
+              <span class="badge">Tenacious</span>
+              <span class="badge">Adaptable</span>
+              <span class="badge">Unshakable</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Gateway Overview Deck (5 Visual Cards) -->
+    <section class="container" style="margin-bottom: 2.5rem;">
+      <div class="section-header" style="margin-bottom: 1.75rem;">
+        <span class="section-tag">Learning Pathways</span>
+        <h2 style="font-size: 1.85rem; color: #ffffff;">Choose Your Vocabulary Track</h2>
+        <p style="font-size: 0.9375rem; color: var(--text-muted);">
+          Explore 5 specialized curriculum tracks designed for real-world fluency. Click any track to jump directly to its flashcards.
+        </p>
+      </div>
+
+      <div class="category-overview-grid">
+
+        <!-- All Categories -->
+        <label for="tab-all" class="category-overview-card theme-all" style="cursor: pointer;">
+          <div class="overview-icon">🌟</div>
+          <span class="badge" style="width: fit-content; margin-bottom: 0.5rem; background: rgba(99,102,241,0.2); color: var(--accent-indigo);">All Tracks · A1–C1</span>
+          <h3>All Categories</h3>
+          <p>Browse the complete vocabulary collection — all 12 flashcards across every track and level.</p>
+          <div style="font-size: 0.8125rem; font-weight: 700; color: var(--accent-indigo, #818cf8); display: flex; align-items: center; gap: 0.35rem; margin-top: auto;">
+            Explore 12 Cards &rarr;
+          </div>
+        </label>
+
+        <!-- Business & Tech -->
+        <label for="tab-business" class="category-overview-card theme-business" style="cursor: pointer;">
+          <div class="overview-icon">💼</div>
+          <span class="badge badge-cyan" style="width: fit-content; margin-bottom: 0.5rem;">Track 01 · B2</span>
+          <h3>Business &amp; Tech</h3>
+          <p>High-leverage boardroom vocabulary, agile tech terminology, and workplace efficiency.</p>
+          <div style="font-size: 0.8125rem; font-weight: 700; color: var(--accent-cyan); display: flex; align-items: center; gap: 0.35rem; margin-top: auto;">
+            Explore 3 Cards &rarr;
+          </div>
+        </label>
+
+        <!-- Everyday Life -->
+        <label for="tab-daily" class="category-overview-card theme-daily" style="cursor: pointer;">
+          <div class="overview-icon">☕</div>
+          <span class="badge badge-emerald" style="width: fit-content; margin-bottom: 0.5rem;">Track 02 · B1–B2</span>
+          <h3>Everyday Life</h3>
+          <p>Authentic social descriptors, honest candor, and emotive phrases for genuine connection.</p>
+          <div style="font-size: 0.8125rem; font-weight: 700; color: var(--accent-emerald); display: flex; align-items: center; gap: 0.35rem; margin-top: auto;">
+            Explore 3 Cards &rarr;
+          </div>
+        </label>
+
+        <!-- Idioms & Metaphors -->
+        <label for="tab-idioms" class="category-overview-card theme-idioms" style="cursor: pointer;">
+          <div class="overview-icon">🎭</div>
+          <span class="badge badge-rose" style="width: fit-content; margin-bottom: 0.5rem;">Track 03 · B2</span>
+          <h3>Idioms &amp; Metaphors</h3>
+          <p>Figurative cultural expressions, historical origins, and vivid native speaking idioms.</p>
+          <div style="font-size: 0.8125rem; font-weight: 700; color: var(--accent-rose); display: flex; align-items: center; gap: 0.35rem; margin-top: auto;">
+            Explore 3 Cards &rarr;
+          </div>
+        </label>
+
+        <!-- Academic -->
+        <label for="tab-academic" class="category-overview-card theme-academic" style="cursor: pointer;">
+          <div class="overview-icon">🎓</div>
+          <span class="badge badge-purple" style="width: fit-content; margin-bottom: 0.5rem;">Track 04 · C1</span>
+          <h3>Academic (IELTS/TOEFL)</h3>
+          <p>Band 8+ analytical vocabulary, university lecture terms, and nuanced formal discourse.</p>
+          <div style="font-size: 0.8125rem; font-weight: 700; color: var(--accent-purple); display: flex; align-items: center; gap: 0.35rem; margin-top: auto;">
+            Explore 3 Cards &rarr;
+          </div>
+        </label>
+
+      </div>
+    </section>
+
+    <!-- Interactive Category Filter Navigation (Pure CSS) -->
+    <section class="vocab-filter-section" id="category-tracks">
+      <div class="container">
+
+        <!-- Section label -->
+        <div class="vocab-filter-heading">
+          <span class="vocab-filter-eyebrow">Browse by Track</span>
+        </div>
+
+        <!-- Radio buttons for pure CSS filtering -->
+        <input type="radio" name="vocab-filter" id="tab-all"      class="tab-radio" checked>
+        <input type="radio" name="vocab-filter" id="tab-business" class="tab-radio">
+        <input type="radio" name="vocab-filter" id="tab-daily"    class="tab-radio">
+        <input type="radio" name="vocab-filter" id="tab-idioms"   class="tab-radio">
+        <input type="radio" name="vocab-filter" id="tab-academic" class="tab-radio">
+
+        <!-- Scrollable tab rail -->
+        <div class="tab-filter-wrapper">
+          <nav class="tab-filter-container" aria-label="Vocabulary category filter">
+
+            <label for="tab-all" class="tab-label tab-all">
+              <span class="tab-icon">🌟</span>
+              <span class="tab-text">All Categories</span>
+              <span class="tab-count">12</span>
+            </label>
+
+            <label for="tab-business" class="tab-label tab-business">
+              <span class="tab-icon">💼</span>
+              <span class="tab-text">Business &amp; Tech</span>
+            </label>
+
+            <label for="tab-daily" class="tab-label tab-daily">
+              <span class="tab-icon">☕</span>
+              <span class="tab-text">Everyday Life</span>
+            </label>
+
+            <label for="tab-idioms" class="tab-label tab-idioms">
+              <span class="tab-icon">🎭</span>
+              <span class="tab-text">Idioms &amp; Metaphors</span>
+            </label>
+
+            <label for="tab-academic" class="tab-label tab-academic">
+              <span class="tab-icon">🎓</span>
+              <span class="tab-text">Academic (IELTS/TOEFL)</span>
+            </label>
+
+          </nav>
+        </div>
+
+      </div>
+
+      <!-- Category Modular Sections Wrapper -->
+      <div class="category-sections-wrapper">
+
+        <!-- ==========================================
+             TRACK 1: 💼 BUSINESS & TECH (3 CARDS)
+             ========================================== -->
+        <div class="vocab-category-block block-business">
+          <div class="category-banner">
+            <div class="category-banner-left">
+              <div class="category-banner-icon" style="background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.3); color: var(--accent-cyan);">
+                💼
+              </div>
+              <div>
+                <h3 class="category-banner-title">Business, Technology & Strategy</h3>
+                <p class="category-banner-desc">Executive communication, project capacity, and corporate agility</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <span class="badge badge-cyan">3 Flashcards</span>
+              <span class="badge tag-intermediate">CEFR B2</span>
+            </div>
+          </div>
+
+          <div class="grid grid-3">
+            <!-- Card 1: Leverage -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-1" class="flashcard-toggle">
+              <label for="card-toggle-1" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-cyan">💼 Business</span>
+                    <span class="badge tag-intermediate">B2</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Leverage</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/ˈlɛv.ər.ɪdʒ/ · verb</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-cyan" style="align-self: flex-start; margin-bottom: 0.5rem;">Definition & Context</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    To use an existing asset or tool to achieve maximum advantage.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "We can leverage modern AI tools to accelerate language learning."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Mnemonic: A mechanical lever lifts heavy loads with minimal effort.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Card 2: Bandwidth -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-2" class="flashcard-toggle">
+              <label for="card-toggle-2" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-cyan">💼 Business</span>
+                    <span class="badge tag-intermediate">B2</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Bandwidth</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/ˈbænd.wɪdθ/ · noun</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-cyan" style="align-self: flex-start; margin-bottom: 0.5rem;">Definition & Context</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    The mental energy or time capacity required to manage additional duties.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "I don't have the bandwidth to take on a second project this week."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Mnemonic: An internet cable that buffers when too many devices connect.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Card 3: Bottleneck -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-3" class="flashcard-toggle">
+              <label for="card-toggle-3" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-cyan">💼 Business</span>
+                    <span class="badge tag-intermediate">B2</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Bottleneck</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/ˈbɒt.əl.nɛk/ · noun</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-cyan" style="align-self: flex-start; margin-bottom: 0.5rem;">Business Term</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    A critical point of obstruction that constricts flow through an entire pipeline.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "Manual document approval is the primary bottleneck in our team's workflow."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Visual: The narrow neck of a glass bottle slows down the liquid exiting.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TRACK 2: ☕ EVERYDAY LIFE (3 CARDS)
+             ========================================== -->
+        <div class="vocab-category-block block-daily">
+          <div class="category-banner">
+            <div class="category-banner-left">
+              <div class="category-banner-icon" style="background: rgba(16, 185, 129, 0.12); border-color: rgba(16, 185, 129, 0.3); color: var(--accent-emerald);">
+                ☕
+              </div>
+              <div>
+                <h3 class="category-banner-title">Everyday Conversations & Social Nuance</h3>
+                <p class="category-banner-desc">Authentic adjectives and feelings for smooth social interaction</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <span class="badge badge-emerald">3 Flashcards</span>
+              <span class="badge tag-intermediate">CEFR B1–B2</span>
+            </div>
+          </div>
+
+          <div class="grid grid-3">
+            <!-- Card 4: Serendipity -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-4" class="flashcard-toggle">
+              <label for="card-toggle-4" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-emerald">☕ Everyday</span>
+                    <span class="badge tag-intermediate">B2</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Serendipity</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/ˌsɛr.ənˈdɪp.ə.ti/ · noun</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-emerald" style="align-self: flex-start; margin-bottom: 0.5rem;">Definition & Context</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    Finding good or delightful things purely by fortunate coincidence.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "Meeting my closest friend while waiting at a train station was pure serendipity."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Mnemonic: Sounds like 'serene dip' — a delightful unexpected dip in good luck.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Card 5: Candid -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-5" class="flashcard-toggle">
+              <label for="card-toggle-5" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-emerald">☕ Everyday</span>
+                    <span class="badge tag-beginner">B1</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Candid</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/ˈkæn.dɪd/ · adjective</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-emerald" style="align-self: flex-start; margin-bottom: 0.5rem;">Definition & Context</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    Completely truthful, straightforward, and sincere; natural and unposed.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "I deeply appreciate your candid feedback on my draft presentation."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Mnemonic: A 'candid photograph' captures genuine emotion without artificial posing.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Card 6: Nostalgia -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-6" class="flashcard-toggle">
+              <label for="card-toggle-6" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-emerald">☕ Everyday</span>
+                    <span class="badge tag-intermediate">B1</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Nostalgia</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/nɒsˈtæl.dʒə/ · noun</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-emerald" style="align-self: flex-start; margin-bottom: 0.5rem;">Definition & Context</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    A bittersweet sentimental longing or wistful affection for the past.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "Hearing that acoustic song filled him with profound nostalgia for his university days."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Synonyms: Reminiscence, sentimental yearning, warmth for fond memories.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TRACK 3: 🎭 IDIOMS & METAPHORS (3 CARDS)
+             ========================================== -->
+        <div class="vocab-category-block block-idioms">
+          <div class="category-banner">
+            <div class="category-banner-left">
+              <div class="category-banner-icon" style="background: rgba(244, 63, 94, 0.12); border-color: rgba(244, 63, 94, 0.3); color: var(--accent-rose);">
+                🎭
+              </div>
+              <div>
+                <h3 class="category-banner-title">Idioms, Metaphors & Cultural Phrasing</h3>
+                <p class="category-banner-desc">Vibrant figurative speech with historical roots and native flair</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <span class="badge badge-rose">3 Flashcards</span>
+              <span class="badge tag-intermediate">CEFR B2</span>
+            </div>
+          </div>
+
+          <div class="grid grid-3">
+            <!-- Card 7: Bite the Bullet -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-7" class="flashcard-toggle">
+              <label for="card-toggle-7" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-rose">🎭 Idiom</span>
+                    <span class="badge tag-intermediate">B2</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.45rem; color: #ffffff; margin-bottom: 0.25rem;">Bite the Bullet</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/baɪt ðə ˈbʊl.ɪt/ · phrase</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-rose" style="align-self: flex-start; margin-bottom: 0.5rem;">Figurative Meaning</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    To face a difficult or unavoidable task with courage and resolve.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "I finally bit the bullet and scheduled my international job interview."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Origin: Soldiers bit lead bullets during historic battlefield operations.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Card 8: Hit the Nail on the Head -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-8" class="flashcard-toggle">
+              <label for="card-toggle-8" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-rose">🎭 Idiom</span>
+                    <span class="badge tag-intermediate">B2</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.45rem; color: #ffffff; margin-bottom: 0.25rem;">Hit the Nail on the Head</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/hɪt ðə neɪl.../ · phrase</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-rose" style="align-self: flex-start; margin-bottom: 0.5rem;">Figurative Meaning</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    To state or describe a situation with pinpoint accuracy.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "You hit the nail on the head: daily consistency is the true secret to fluency."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Mnemonic: A master craftsman landing a hammer perfectly on the nail center.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Card 9: Burn the Midnight Oil -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-9" class="flashcard-toggle">
+              <label for="card-toggle-9" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-rose">🎭 Idiom</span>
+                    <span class="badge tag-intermediate">B1</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.35rem; color: #ffffff; margin-bottom: 0.25rem;">Burn the Midnight Oil</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/bɜːn ðə ˈmɪd.naɪt.../ · phrase</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-rose" style="align-self: flex-start; margin-bottom: 0.5rem;">Figurative Meaning</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    To work, write, or study diligently into the late hours of the night.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "She burned the midnight oil to finish her dissertation before the deadline."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Origin: Refers to burning vegetable oil in lamps before electric lights existed.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+        <!-- ==========================================
+             TRACK 4: 🎓 ACADEMIC IELTS/TOEFL (3 CARDS)
+             ========================================== -->
+        <div class="vocab-category-block block-academic">
+          <div class="category-banner">
+            <div class="category-banner-left">
+              <div class="category-banner-icon" style="background: rgba(168, 85, 247, 0.12); border-color: rgba(168, 85, 247, 0.3); color: var(--accent-purple);">
+                🎓
+              </div>
+              <div>
+                <h3 class="category-banner-title">Academic & IELTS Band 8+ Vocabulary</h3>
+                <p class="category-banner-desc">Formal discourse, analytical adjectives, and scientific essay terminology</p>
+              </div>
+            </div>
+            <div style="display: flex; gap: 0.5rem; align-items: center;">
+              <span class="badge badge-purple">3 Flashcards</span>
+              <span class="badge tag-advanced">CEFR C1</span>
+            </div>
+          </div>
+
+          <div class="grid grid-3">
+            <!-- Card 10: Ubiquitous -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-10" class="flashcard-toggle">
+              <label for="card-toggle-10" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-purple">🎓 Academic</span>
+                    <span class="badge tag-advanced">C1</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Ubiquitous</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/juːˈbɪk.wɪ.təs/ · adjective</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-purple" style="align-self: flex-start; margin-bottom: 0.5rem;">Academic Meaning</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    Existing or being encountered everywhere simultaneously; omnipresent.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "Artificial intelligence tools have become ubiquitous across higher education."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>High-scoring IELTS Band 8+ essay term. Synonyms: Pervasive, universal.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Card 11: Pragmatic -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-11" class="flashcard-toggle">
+              <label for="card-toggle-11" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-purple">🎓 Academic</span>
+                    <span class="badge tag-advanced">C1</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Pragmatic</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/præɡˈmæt.ɪk/ · adjective</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-purple" style="align-self: flex-start; margin-bottom: 0.5rem;">Academic Meaning</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    Evaluating situations sensibly and realistically based on practical results.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "We need a pragmatic study schedule that accommodates busy work routines."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Opposite: Dogmatic, idealistic. Synonyms: Practical, expedient.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+
+            <!-- Card 12: Ambiguous -->
+            <div class="flashcard-wrapper">
+              <input type="checkbox" id="card-toggle-12" class="flashcard-toggle">
+              <label for="card-toggle-12" class="flashcard-inner">
+                <div class="flashcard-front">
+                  <div style="display: flex; justify-content: space-between; align-items: center;">
+                    <span class="badge badge-purple">🎓 Academic</span>
+                    <span class="badge tag-advanced">C1</span>
+                  </div>
+                  <div>
+                    <h3 style="font-size: 1.75rem; color: #ffffff; margin-bottom: 0.25rem;">Ambiguous</h3>
+                    <div style="font-family: var(--font-mono); color: var(--accent-purple); font-size: 0.875rem;">/æmˈbɪɡ.ju.əs/ · adjective</div>
+                  </div>
+                  <div class="card-flip-prompt">
+                    <span>🔄 Click / Hover to Flip</span>
+                  </div>
+                </div>
+                <div class="flashcard-back">
+                  <span class="badge badge-purple" style="align-self: flex-start; margin-bottom: 0.5rem;">Academic Meaning</span>
+                  <p style="font-size: 0.9375rem; color: #ffffff; font-weight: 600; margin-bottom: 0.5rem;">
+                    Open to more than one interpretation; unclear or having double meaning.
+                  </p>
+                  <div style="font-size: 0.8125rem; color: var(--text-secondary); margin-bottom: 0.75rem; font-style: italic;">
+                    "His statement was deliberately ambiguous to maintain broad political consensus."
+                  </div>
+                  <div style="font-size: 0.75rem; color: var(--accent-amber); margin-top: auto;">
+                    💡 <em>Root: 'Ambi' means both or around. Opposite: Explicit, unequivocal.</em>
+                  </div>
+                </div>
+              </label>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Collocation Power Pairs Spotlight -->
+    <section class="section" style="background: rgba(15, 23, 42, 0.4); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Natural Lexical Combinations</span>
+          <h2 class="section-title">Collocation Power Pairs</h2>
+          <p class="section-description">
+            Never say <em>"do a mistake"</em> or <em>"make an exercise"</em> again. Learn words that naturally belong together in authentic English.
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <div class="card">
+            <h4 style="font-size: 1.15rem; color: var(--accent-cyan); margin-bottom: 0.75rem;">Make vs. Do</h4>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+              <div>✅ <strong>Make</strong> a decision / a mistake / an effort / progress</div>
+              <div>✅ <strong>Do</strong> homework / business / research / your best</div>
+              <div style="color: var(--accent-rose); font-size: 0.8125rem; margin-top: 0.25rem;">❌ Never say: "Do a mistake"</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4 style="font-size: 1.15rem; color: var(--accent-purple); margin-bottom: 0.75rem;">Strong Adjectives</h4>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+              <div>✅ <strong>Bitterly</strong> disappointed (not "angrily disappointed")</div>
+              <div>✅ <strong>Deeply</strong> concerned / moved</div>
+              <div>✅ <strong>Highly</strong> likely / recommended / successful</div>
+            </div>
+          </div>
+
+          <div class="card">
+            <h4 style="font-size: 1.15rem; color: var(--accent-emerald); margin-bottom: 0.75rem;">Time & Action</h4>
+            <div style="display: flex; flex-direction: column; gap: 0.5rem; font-size: 0.875rem;">
+              <div>✅ <strong>Save</strong> time / <strong>Spend</strong> time / <strong>Waste</strong> time</div>
+              <div>✅ <strong>Run out of</strong> time / <strong>In the nick of</strong> time</div>
+              <div>✅ <strong>Draw to</strong> a close (end naturally)</div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 2.5rem;">
+          <a href="quiz.html" class="btn btn-primary">Test These Words in Quiz &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <span>Lingua</span>AI
+          </a>
+          <p>
+            An ultra-modern, student-friendly AI English learning ecosystem crafted with clean HTML5 & CSS3. Helping global students build confident English fluency.
+          </p>
+          <div class="footer-badge">
+            <span class="footer-badge-dot"></span> 100% Pure HTML5 & CSS3 Platform
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Study Labs</h4>
+          <div class="footer-links">
+            <a href="vocabulary.html">Vocabulary Flashcards</a>
+            <a href="grammar.html">Grammar Studio</a>
+            <a href="sentences.html">Daily Sentences</a>
+            <a href="speaking.html">Speaking Practice</a>
+            <a href="reading.html">Reading Room</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Tools & Tests</h4>
+          <div class="footer-links">
+            <a href="quiz.html">Interactive Quiz</a>
+            <a href="progress.html">Study Streak Tracker</a>
+            <a href="about.html">CEFR Framework (A1-C2)</a>
+            <a href="about.html#methodology">AI Study Methodology</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Platform & Help</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Support</a>
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#community">Student Community</a>
+            <a href="index.html">Return to Top</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 LinguaAI English Learning. Built with pure HTML & CSS for students worldwide.</div>
+        <div class="footer-chips">
+          <span class="cefr-chip">A1 Beginner</span>
+          <span class="cefr-chip">A2 Elementary</span>
+          <span class="cefr-chip">B1 Intermediate</span>
+          <span class="cefr-chip">B2 Upper</span>
+          <span class="cefr-chip">C1 Advanced</span>
+          <span class="cefr-chip">C2 Mastery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

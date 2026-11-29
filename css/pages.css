@@ -1,0 +1,1165 @@
+/* ==========================================================================
+   PAGE-SPECIFIC INTERACTIVE STYLES
+   Hero, Vocabulary 3D Cards, Grammar, Sentences, Speaking, Quiz, Progress
+   ========================================================================== */
+
+/* ==========================================================================
+   1. HERO SECTION & AI DEMO PREVIEW
+   ========================================================================== */
+
+.hero-section {
+  padding-top: 5rem;
+  padding-bottom: 6rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 3.5rem;
+  align-items: center;
+}
+
+.hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.4rem 1rem;
+  background: rgba(99, 102, 241, 0.12);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  border-radius: var(--radius-full);
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--primary-light);
+  margin-bottom: 1.5rem;
+}
+
+.hero-badge-pulse {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-cyan);
+  box-shadow: 0 0 10px var(--accent-cyan);
+  animation: pulseGlow 2s infinite;
+}
+
+.hero-title {
+  font-size: clamp(2.5rem, 5vw, 3.75rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1.5rem;
+  letter-spacing: -0.03em;
+}
+
+.hero-title .gradient-text {
+  background: var(--gradient-primary);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  color: var(--text-secondary);
+  line-height: 1.65;
+  margin-bottom: 2rem;
+  max-width: 540px;
+}
+
+.hero-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 2.5rem;
+}
+
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid var(--border-subtle);
+}
+
+.stat-item h3 {
+  font-size: 1.65rem;
+  font-weight: 800;
+  color: #ffffff;
+  line-height: 1;
+}
+
+.stat-item p {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  margin-top: 0.35rem;
+}
+
+/* Simulated AI Chat Preview Card */
+.ai-preview-card {
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-xl);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-lg), 0 0 40px rgba(99, 102, 241, 0.15);
+  backdrop-filter: blur(20px);
+  position: relative;
+}
+
+.ai-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--border-subtle);
+  margin-bottom: 1.25rem;
+}
+
+.ai-status {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--accent-emerald);
+}
+
+.ai-status-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent-emerald);
+  box-shadow: 0 0 8px var(--accent-emerald);
+}
+
+.chat-bubble {
+  padding: 0.85rem 1.15rem;
+  border-radius: var(--radius-md);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+  margin-bottom: 0.85rem;
+  position: relative;
+}
+
+.chat-bubble-user {
+  background: rgba(99, 102, 241, 0.15);
+  border: 1px solid rgba(99, 102, 241, 0.3);
+  color: var(--text-main);
+  border-bottom-right-radius: 4px;
+  margin-left: 2rem;
+}
+
+.chat-bubble-ai {
+  background: rgba(30, 41, 59, 0.8);
+  border: 1px solid var(--border-subtle);
+  color: var(--text-main);
+  border-bottom-left-radius: 4px;
+  margin-right: 2rem;
+}
+
+.ai-correction-box {
+  background: rgba(16, 185, 129, 0.08);
+  border: 1px solid rgba(16, 185, 129, 0.25);
+  border-radius: var(--radius-sm);
+  padding: 0.65rem 0.85rem;
+  margin-top: 0.65rem;
+  font-size: 0.8125rem;
+}
+
+.ai-correction-tag {
+  color: var(--accent-emerald);
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  margin-bottom: 0.25rem;
+}
+
+.floating-pill {
+  position: absolute;
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid var(--border-medium);
+  padding: 0.5rem 0.9rem;
+  border-radius: var(--radius-full);
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  box-shadow: var(--shadow-md);
+  z-index: 2;
+}
+
+.floating-pill-1 {
+  top: -15px;
+  right: 25px;
+  color: var(--accent-amber);
+}
+
+.floating-pill-2 {
+  bottom: -15px;
+  left: 20px;
+  color: var(--accent-cyan);
+}
+
+@media (max-width: 960px) {
+  .hero-grid {
+    grid-template-columns: 1fr;
+    gap: 3rem;
+  }
+  .ai-preview-card {
+    max-width: 520px;
+    margin: 0 auto;
+  }
+}
+
+/* ==========================================================================
+   2. VOCABULARY - 3D FLIP FLASHCARDS & FILTER TABS
+   ========================================================================== */
+
+/* Flashcard 3D Container */
+.flashcard-wrapper {
+  perspective: 1000px;
+  min-height: 260px;
+}
+
+.flashcard-toggle {
+  display: none;
+}
+
+.flashcard-inner {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  text-align: center;
+  transition: transform 0.6s cubic-bezier(0.4, 0, 0.2, 1);
+  transform-style: preserve-3d;
+  cursor: pointer;
+}
+
+/* Flip on Checkbox Checked or Card Hover */
+.flashcard-toggle:checked + .flashcard-inner,
+.flashcard-inner:hover {
+  transform: rotateY(180deg);
+}
+
+.flashcard-front, .flashcard-back {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  -webkit-backface-visibility: hidden;
+  backface-visibility: hidden;
+  border-radius: var(--radius-lg);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-sm);
+}
+
+.flashcard-front {
+  background: linear-gradient(145deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
+}
+
+.flashcard-back {
+  background: linear-gradient(145deg, rgba(15, 23, 42, 0.95) 0%, rgba(30, 41, 59, 0.8) 100%);
+  transform: rotateY(180deg);
+  border-color: rgba(99, 102, 241, 0.35);
+  text-align: left;
+}
+
+.card-flip-prompt {
+  font-size: 0.75rem;
+  color: var(--text-dim);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* ==========================================================================
+   2. VOCABULARY - CATEGORY GATEWAY & MODULAR TRACK BLOCKS
+   ========================================================================== */
+
+/* Category Overview Gateway Deck */
+.category-overview-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 3.5rem;
+}
+
+.category-overview-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  transition: all var(--transition-normal);
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  backdrop-filter: blur(16px);
+}
+
+.category-overview-card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: var(--border-subtle);
+  transition: background var(--transition-fast);
+}
+
+.category-overview-card.theme-all::before { background: linear-gradient(135deg, #818cf8, #6366f1); }
+.category-overview-card.theme-business::before { background: var(--gradient-primary); }
+.category-overview-card.theme-daily::before { background: var(--gradient-emerald); }
+.category-overview-card.theme-idioms::before { background: var(--gradient-accent); }
+.category-overview-card.theme-academic::before { background: var(--gradient-purple); }
+
+.category-overview-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+  border-color: rgba(255, 255, 255, 0.2);
+}
+
+.category-overview-card .overview-icon {
+  font-size: 2rem;
+  margin-bottom: 0.75rem;
+}
+
+.category-overview-card h3 {
+  font-size: 1.15rem;
+  color: #ffffff;
+  margin-bottom: 0.35rem;
+}
+
+.category-overview-card p {
+  font-size: 0.8125rem;
+  color: var(--text-muted);
+  line-height: 1.5;
+  margin-bottom: 1rem;
+}
+
+@media (max-width: 1200px) {
+  .category-overview-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .category-overview-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .category-overview-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   CATEGORY FILTER NAV — Modern Pill-Style Horizontal Tab Bar
+   ========================================================================== */
+
+/* Outer scroll wrapper so the row never wraps on small screens */
+.tab-filter-wrapper {
+  overflow-x: auto;
+  overflow-y: visible;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;          /* Firefox */
+  margin-bottom: 3rem;
+  /* Fade-out edges on overflow */
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 3%,
+    black 97%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 3%,
+    black 97%,
+    transparent 100%
+  );
+}
+.tab-filter-wrapper::-webkit-scrollbar {
+  display: none;                  /* Chrome / Safari */
+}
+
+/* Inner pill row */
+.tab-filter-container {
+  display: inline-flex;           /* shrink-wrap to content */
+  align-items: center;
+  gap: 0.625rem;
+  padding: 0.375rem;
+  min-width: 100%;                /* stretch to full width on desktop */
+  justify-content: center;
+  /* Frosted glass pill tray */
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-full);
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255,255,255,0.06);
+  white-space: nowrap;            /* keep all pills on one row */
+}
+
+.tab-radio {
+  display: none;
+}
+
+/* ---- Individual pill label ---- */
+.tab-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.625rem 1.375rem;
+  border-radius: var(--radius-full);
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  color: var(--text-muted);
+  cursor: pointer;
+  user-select: none;
+  transition:
+    background   var(--transition-normal),
+    color        var(--transition-normal),
+    box-shadow   var(--transition-normal),
+    transform    0.22s cubic-bezier(0.34, 1.56, 0.64, 1);
+  white-space: nowrap;
+  position: relative;
+  text-align: center;
+  /* no border, no ::before on inactive — clean look */
+  border: 1px solid transparent;
+}
+
+/* Subtle hover lift on inactive pills */
+.tab-label:hover {
+  color: #ffffff;
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.12);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* ---- Active pills: bright, filled, glowing ---- */
+
+/* All Categories — indigo */
+#tab-all:checked ~ .tab-filter-wrapper .tab-filter-container label[for="tab-all"] {
+  background: linear-gradient(135deg, rgba(99,102,241,0.35) 0%, rgba(129,140,248,0.2) 100%);
+  border-color: rgba(99, 102, 241, 0.6);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow:
+    0 0 0 1px rgba(99,102,241,0.35),
+    0 6px 24px rgba(99, 102, 241, 0.4),
+    inset 0 1px 0 rgba(255,255,255,0.12);
+  transform: translateY(-1px);
+}
+
+/* Business & Tech — cyan */
+#tab-business:checked ~ .tab-filter-wrapper .tab-filter-container label[for="tab-business"] {
+  background: linear-gradient(135deg, rgba(56,189,248,0.28) 0%, rgba(14,165,233,0.15) 100%);
+  border-color: rgba(56, 189, 248, 0.6);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow:
+    0 0 0 1px rgba(56,189,248,0.3),
+    0 6px 24px rgba(56, 189, 248, 0.35),
+    inset 0 1px 0 rgba(255,255,255,0.1);
+  transform: translateY(-1px);
+}
+
+/* Everyday Life — emerald */
+#tab-daily:checked ~ .tab-filter-wrapper .tab-filter-container label[for="tab-daily"] {
+  background: linear-gradient(135deg, rgba(16,185,129,0.28) 0%, rgba(52,211,153,0.15) 100%);
+  border-color: rgba(16, 185, 129, 0.6);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow:
+    0 0 0 1px rgba(16,185,129,0.3),
+    0 6px 24px rgba(16, 185, 129, 0.35),
+    inset 0 1px 0 rgba(255,255,255,0.1);
+  transform: translateY(-1px);
+}
+
+/* Idioms & Metaphors — rose */
+#tab-idioms:checked ~ .tab-filter-wrapper .tab-filter-container label[for="tab-idioms"] {
+  background: linear-gradient(135deg, rgba(244,63,94,0.28) 0%, rgba(251,113,133,0.15) 100%);
+  border-color: rgba(244, 63, 94, 0.6);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow:
+    0 0 0 1px rgba(244,63,94,0.3),
+    0 6px 24px rgba(244, 63, 94, 0.35),
+    inset 0 1px 0 rgba(255,255,255,0.1);
+  transform: translateY(-1px);
+}
+
+/* Academic — purple */
+#tab-academic:checked ~ .tab-filter-wrapper .tab-filter-container label[for="tab-academic"] {
+  background: linear-gradient(135deg, rgba(168,85,247,0.28) 0%, rgba(192,132,252,0.15) 100%);
+  border-color: rgba(168, 85, 247, 0.6);
+  color: #ffffff;
+  font-weight: 700;
+  box-shadow:
+    0 0 0 1px rgba(168,85,247,0.3),
+    0 6px 24px rgba(168, 85, 247, 0.35),
+    inset 0 1px 0 rgba(255,255,255,0.1);
+  transform: translateY(-1px);
+}
+
+/* Responsive: on small screens allow horizontal scroll */
+@media (max-width: 860px) {
+  .tab-filter-container {
+    justify-content: flex-start;
+    min-width: max-content;
+    border-radius: var(--radius-lg);
+  }
+  .tab-filter-wrapper {
+    padding: 0 1rem;   /* breathing room at edges */
+  }
+}
+
+@media (max-width: 480px) {
+  .tab-label {
+    font-size: 0.8375rem;
+    padding: 0.55rem 1.1rem;
+  }
+}
+
+/* Category Modular Track Blocks — Box Container Style */
+.vocab-category-block {
+  margin-bottom: 2rem;
+  animation: fadeIn 0.4s ease;
+  background: rgba(15, 23, 42, 0.65);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-xl, 1.25rem);
+  padding: 2rem;
+  backdrop-filter: blur(16px);
+  position: relative;
+  overflow: hidden;
+}
+
+/* Colored left-border accent per category */
+.vocab-category-block::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 4px;
+  border-radius: 4px 0 0 4px;
+}
+.block-business::before { background: linear-gradient(180deg, #0ea5e9, #38bdf8); }
+.block-daily::before    { background: linear-gradient(180deg, #10b981, #34d399); }
+.block-idioms::before   { background: linear-gradient(180deg, #f43f5e, #fb7185); }
+.block-academic::before { background: linear-gradient(180deg, #a855f7, #c084fc); }
+
+.category-banner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.75rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid var(--border-subtle);
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.category-banner-left {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.category-banner-icon {
+  width: 52px;
+  height: 52px;
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid var(--border-subtle);
+  flex-shrink: 0;
+}
+
+.category-banner-title {
+  font-size: 1.35rem;
+  color: #ffffff;
+  margin: 0;
+  font-weight: 700;
+}
+
+.category-banner-desc {
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  margin-top: 0.25rem;
+}
+
+/* Hide / Show Category Blocks based on Tab Selection */
+#tab-business:checked ~ .category-sections-wrapper .vocab-category-block:not(.block-business),
+#tab-daily:checked ~ .category-sections-wrapper .vocab-category-block:not(.block-daily),
+#tab-idioms:checked ~ .category-sections-wrapper .vocab-category-block:not(.block-idioms),
+#tab-academic:checked ~ .category-sections-wrapper .vocab-category-block:not(.block-academic) {
+  display: none;
+}
+
+/* Wrapper stacks blocks with gap */
+.category-sections-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+/* Flashcard grid inside each box */
+.vocab-category-block .grid-3 {
+  margin-top: 0.25rem;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* ==========================================================================
+   3. GRAMMAR - TENSE MATRIX & MISTAKE COMPARISON CARDS
+   ========================================================================== */
+
+.tense-matrix {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0.75rem;
+  margin: 1.5rem 0;
+}
+
+.tense-matrix th, .tense-matrix td {
+  padding: 1.15rem;
+  border-radius: var(--radius-md);
+  text-align: left;
+}
+
+.tense-matrix th {
+  background: rgba(30, 41, 59, 0.6);
+  color: var(--accent-cyan);
+  font-weight: 700;
+  font-size: 0.875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border: 1px solid var(--border-subtle);
+}
+
+.tense-cell {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  transition: all var(--transition-fast);
+}
+
+.tense-cell:hover {
+  background: var(--bg-surface-elevated);
+  border-color: rgba(99, 102, 241, 0.4);
+  transform: translateY(-2px);
+}
+
+.tense-formula {
+  font-family: var(--font-mono);
+  font-size: 0.8125rem;
+  color: var(--accent-purple);
+  margin-top: 0.4rem;
+}
+
+/* Wrong vs Right Mistake Cards */
+.mistake-card {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+  margin-bottom: 1.25rem;
+}
+
+.mistake-box {
+  padding: 1.35rem;
+  position: relative;
+}
+
+.mistake-box.wrong {
+  background: rgba(244, 63, 94, 0.08);
+  border-right: 1px solid rgba(244, 63, 94, 0.2);
+}
+
+.mistake-box.correct {
+  background: rgba(16, 185, 129, 0.08);
+}
+
+.mistake-label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.mistake-box.wrong .mistake-label {
+  color: var(--accent-rose);
+}
+
+.mistake-box.correct .mistake-label {
+  color: var(--accent-emerald);
+}
+
+.mistake-text {
+  font-size: 1.0625rem;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.mistake-box.wrong .mistake-text {
+  text-decoration: line-through;
+  color: #fca5a5;
+}
+
+.mistake-box.correct .mistake-text {
+  color: #a7f3d0;
+}
+
+.mistake-explanation {
+  grid-column: 1 / -1;
+  background: rgba(15, 23, 42, 0.75);
+  padding: 0.85rem 1.35rem;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  border-top: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 680px) {
+  .mistake-card {
+    grid-template-columns: 1fr;
+  }
+  .mistake-box.wrong {
+    border-right: none;
+    border-bottom: 1px solid rgba(244, 63, 94, 0.2);
+  }
+}
+
+/* ==========================================================================
+   4. DAILY SENTENCES - SITUATIONAL DIALOGUES & FORMALITY
+   ========================================================================== */
+
+.dialogue-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  transition: all var(--transition-fast);
+}
+
+.dialogue-card:hover {
+  border-color: rgba(56, 189, 248, 0.3);
+  box-shadow: var(--shadow-sm);
+}
+
+.formality-meter {
+  display: flex;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.formality-level {
+  flex: 1;
+  padding: 0.65rem 0.85rem;
+  border-radius: var(--radius-sm);
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  font-size: 0.8125rem;
+}
+
+.formality-level.active {
+  background: rgba(56, 189, 248, 0.1);
+  border-color: rgba(56, 189, 248, 0.3);
+}
+
+.formality-tag {
+  font-weight: 700;
+  font-size: 0.6875rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.25rem;
+}
+
+/* ==========================================================================
+   5. SPEAKING PRACTICE - PHONETICS & ROLEPLAY
+   ========================================================================== */
+
+.phonetic-symbol {
+  font-family: var(--font-mono);
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  display: inline-block;
+  margin-bottom: 0.35rem;
+}
+
+.roleplay-script {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin: 1.5rem 0;
+}
+
+.script-line {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+}
+
+.script-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.script-avatar.ai {
+  background: var(--gradient-primary);
+  color: #ffffff;
+}
+
+.script-avatar.user {
+  background: var(--gradient-purple);
+  color: #ffffff;
+}
+
+.script-content {
+  background: rgba(30, 41, 59, 0.6);
+  padding: 0.85rem 1.15rem;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--border-subtle);
+  flex: 1;
+}
+
+.script-tip {
+  font-size: 0.75rem;
+  color: var(--accent-amber);
+  margin-top: 0.35rem;
+}
+
+/* ==========================================================================
+   6. PURE CSS INTERACTIVE QUIZ ENGINE
+   ========================================================================== */
+
+.quiz-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  padding: 2rem;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.quiz-question-number {
+  font-size: 0.8125rem;
+  font-weight: 700;
+  color: var(--accent-cyan);
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  margin-bottom: 0.5rem;
+}
+
+.quiz-question-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.quiz-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.quiz-option-radio {
+  display: none;
+}
+
+.quiz-option-label {
+  display: flex;
+  align-items: center;
+  padding: 0.95rem 1.25rem;
+  background: rgba(255, 255, 255, 0.035);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all var(--transition-fast);
+  font-size: 0.9375rem;
+  user-select: none;
+}
+
+.quiz-option-label:hover {
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(255, 255, 255, 0.3);
+  transform: translateX(4px);
+}
+
+.option-indicator {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid var(--text-dim);
+  margin-right: 0.85rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all var(--transition-fast);
+  flex-shrink: 0;
+}
+
+/* Correct Option Checked */
+.quiz-option-radio.is-correct:checked + .quiz-option-label {
+  background: rgba(16, 185, 129, 0.15);
+  border-color: var(--accent-emerald);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(16, 185, 129, 0.3);
+}
+
+.quiz-option-radio.is-correct:checked + .quiz-option-label .option-indicator {
+  background: var(--accent-emerald);
+  border-color: var(--accent-emerald);
+}
+
+.quiz-option-radio.is-correct:checked + .quiz-option-label .option-indicator::after {
+  content: "✓";
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
+/* Wrong Option Checked */
+.quiz-option-radio.is-wrong:checked + .quiz-option-label {
+  background: rgba(244, 63, 94, 0.15);
+  border-color: var(--accent-rose);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(244, 63, 94, 0.3);
+}
+
+.quiz-option-radio.is-wrong:checked + .quiz-option-label .option-indicator {
+  background: var(--accent-rose);
+  border-color: var(--accent-rose);
+}
+
+.quiz-option-radio.is-wrong:checked + .quiz-option-label .option-indicator::after {
+  content: "✕";
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 900;
+}
+
+/* Quiz Feedback Cards (Hidden by default, shown when option is checked) */
+.quiz-feedback {
+  display: none;
+  margin-top: 1.25rem;
+  padding: 1rem 1.25rem;
+  border-radius: var(--radius-md);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+.quiz-option-radio.is-correct:checked ~ .feedback-correct {
+  display: block;
+  background: rgba(16, 185, 129, 0.1);
+  border: 1px solid rgba(16, 185, 129, 0.3);
+  color: #a7f3d0;
+}
+
+.quiz-option-radio.is-wrong:checked ~ .feedback-wrong {
+  display: block;
+  background: rgba(244, 63, 94, 0.1);
+  border: 1px solid rgba(244, 63, 94, 0.3);
+  color: #fca5a5;
+}
+
+/* ==========================================================================
+   7. STUDY PROGRESS DASHBOARD
+   ========================================================================== */
+
+.progress-hero-stat {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  background: linear-gradient(135deg, rgba(30, 41, 59, 0.7) 0%, rgba(15, 23, 42, 0.9) 100%);
+  border: 1px solid var(--border-medium);
+  border-radius: var(--radius-lg);
+}
+
+.streak-flame {
+  width: 56px;
+  height: 56px;
+  border-radius: var(--radius-md);
+  background: linear-gradient(135deg, #f59e0b 0%, #ef4444 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.75rem;
+  box-shadow: 0 0 20px rgba(245, 158, 11, 0.4);
+}
+
+.progress-bar-container {
+  width: 100%;
+  height: 10px;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-top: 0.5rem;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: var(--gradient-primary);
+  transition: width 1s ease;
+}
+
+.progress-bar-fill.cyan {
+  background: var(--accent-cyan);
+}
+
+.progress-bar-fill.purple {
+  background: var(--accent-purple);
+}
+
+.progress-bar-fill.emerald {
+  background: var(--accent-emerald);
+}
+
+/* Checkable Quest List */
+.quest-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.85rem 1.15rem;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-md);
+  margin-bottom: 0.65rem;
+  transition: all var(--transition-fast);
+}
+
+.quest-checkbox {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--primary);
+  cursor: pointer;
+}
+
+.quest-checkbox:checked + .quest-text {
+  text-decoration: line-through;
+  color: var(--text-dim);
+}
+
+/* CEFR Milestone Roadmap */
+.roadmap-nodes {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  margin: 3rem 0;
+}
+
+.roadmap-nodes::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: rgba(255, 255, 255, 0.1);
+  transform: translateY(-50%);
+  z-index: 0;
+}
+
+.roadmap-node {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.node-circle {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--bg-surface-elevated);
+  border: 2px solid var(--border-medium);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.875rem;
+  color: var(--text-muted);
+  transition: all var(--transition-normal);
+}
+
+.roadmap-node.completed .node-circle {
+  background: var(--gradient-primary);
+  border-color: var(--accent-cyan);
+  color: #ffffff;
+  box-shadow: 0 0 16px rgba(99, 102, 241, 0.5);
+}
+
+.roadmap-node.current .node-circle {
+  background: var(--accent-cyan);
+  border-color: #ffffff;
+  color: var(--bg-dark);
+  box-shadow: 0 0 20px rgba(56, 189, 248, 0.6);
+  animation: pulseGlow 2s infinite;
+}
+
+@media (max-width: 680px) {
+  .roadmap-nodes {
+    flex-direction: column;
+    gap: 1.5rem;
+    align-items: flex-start;
+    padding-left: 2rem;
+  }
+  .roadmap-nodes::before {
+    top: 0;
+    bottom: 0;
+    left: 42px;
+    width: 3px;
+    height: 100%;
+    transform: none;
+  }
+  .roadmap-node {
+    flex-direction: row;
+    gap: 1rem;
+  }
+}

@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Test your English proficiency with our pure HTML and CSS interactive quiz. Instant validation, detailed grammatical explanations, and CEFR level guidance.">
+  <title>Interactive English Quiz Arena | LinguaAI</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LinguaAI Home">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <span>Lingua</span>AI
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="vocabulary.html" class="nav-link">Vocabulary</a>
+        <a href="grammar.html" class="nav-link">Grammar</a>
+        <a href="sentences.html" class="nav-link">Daily Sentences</a>
+        <a href="speaking.html" class="nav-link">Speaking</a>
+        <a href="reading.html" class="nav-link">Reading</a>
+        <a href="quiz.html" class="nav-link active">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="progress.html" class="btn btn-primary btn-sm">My Progress</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Header -->
+    <section class="section-sm" style="background: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.15) 0%, transparent 70%); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container" style="text-align: center; max-width: 800px; padding-top: 2rem; padding-bottom: 2rem;">
+        <span class="section-tag">Instant Knowledge Validation</span>
+        <h1 class="section-title">Interactive English Quiz Arena</h1>
+        <p class="section-description">
+          Click any option below for <strong style="color: var(--accent-emerald);">immediate visual validation</strong> and comprehensive grammatical explanations powered by pure CSS.
+        </p>
+      </div>
+    </section>
+
+    <!-- Quiz Container (Pure HTML/CSS Form) -->
+    <section class="container section">
+      <form id="english-quiz" style="max-width: 820px; margin: 0 auto;">
+
+        <!-- Quiz Meta Bar -->
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem; background: rgba(15, 23, 42, 0.7); padding: 1rem 1.5rem; border-radius: var(--radius-md); border: 1px solid var(--border-subtle); flex-wrap: wrap; gap: 1rem;">
+          <div style="display: flex; align-items: center; gap: 0.75rem;">
+            <span class="badge badge-emerald">5 Questions</span>
+            <span style="font-size: 0.875rem; color: var(--text-secondary);">Mixed Grammar, Lexicon & Idioms</span>
+          </div>
+          <button type="reset" class="btn btn-secondary btn-sm" title="Clear all answers to try again">
+            🔄 Reset Quiz Options
+          </button>
+        </div>
+
+        <!-- Question 1: Tenses (Future Perfect) -->
+        <div class="quiz-card">
+          <div class="quiz-question-number">Question 1 of 5 · Tenses & Time</div>
+          <h3 class="quiz-question-title">
+            "By December next year, Dr. Emily Carter ________ her groundbreaking research on linguistics."
+          </h3>
+
+          <div class="quiz-options">
+            <!-- Option A (Wrong) -->
+            <input type="radio" name="q1" id="q1-a" class="quiz-option-radio is-wrong">
+            <label for="q1-a" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              A) will complete
+            </label>
+
+            <!-- Option B (Correct) -->
+            <input type="radio" name="q1" id="q1-b" class="quiz-option-radio is-correct">
+            <label for="q1-b" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              B) will have completed
+            </label>
+
+            <!-- Option C (Wrong) -->
+            <input type="radio" name="q1" id="q1-c" class="quiz-option-radio is-wrong">
+            <label for="q1-c" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              C) had completed
+            </label>
+
+            <!-- Option D (Wrong) -->
+            <input type="radio" name="q1" id="q1-d" class="quiz-option-radio is-wrong">
+            <label for="q1-d" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              D) is completing
+            </label>
+
+            <!-- Feedback Boxes triggered by CSS sibling selector -->
+            <div class="quiz-feedback feedback-correct">
+              🎉 <strong>Correct!</strong> When referring to an action that will be finished <em>before</em> a specific deadline in the future (<em>"By December next year..."</em>), English requires the <strong>Future Perfect Tense</strong> (<code>will have + Past Participle</code>).
+            </div>
+
+            <div class="quiz-feedback feedback-wrong">
+              ❌ <strong>Not quite.</strong> Notice the time marker <em>"By December next year"</em>. When a future deadline is set, we need the <strong>Future Perfect</strong> tense (<em>will have completed</em>), showing the action precedes that future point.
+            </div>
+          </div>
+        </div>
+
+        <!-- Question 2: Preposition + Gerund -->
+        <div class="quiz-card">
+          <div class="quiz-question-number">Question 2 of 5 · Prepositions & Gerunds</div>
+          <h3 class="quiz-question-title">
+            "We are all looking forward to ________ the new international partners in London next week."
+          </h3>
+
+          <div class="quiz-options">
+            <!-- Option A (Wrong) -->
+            <input type="radio" name="q2" id="q2-a" class="quiz-option-radio is-wrong">
+            <label for="q2-a" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              A) meet
+            </label>
+
+            <!-- Option B (Wrong) -->
+            <input type="radio" name="q2" id="q2-b" class="quiz-option-radio is-wrong">
+            <label for="q2-b" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              B) met
+            </label>
+
+            <!-- Option C (Correct) -->
+            <input type="radio" name="q2" id="q2-c" class="quiz-option-radio is-correct">
+            <label for="q2-c" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              C) meeting
+            </label>
+
+            <!-- Option D (Wrong) -->
+            <input type="radio" name="q2" id="q2-d" class="quiz-option-radio is-wrong">
+            <label for="q2-d" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              D) have met
+            </label>
+
+            <div class="quiz-feedback feedback-correct">
+              🎉 <strong>Spot on!</strong> In the expression <em>"look forward to"</em>, the word <em>"to"</em> functions as a <strong>preposition</strong>, not an infinitive marker. Prepositions must always be followed by a noun or gerund (<code>-ing</code>).
+            </div>
+
+            <div class="quiz-feedback feedback-wrong">
+              ❌ <strong>Common mistake!</strong> While it's tempting to think <em>"to meet"</em> is an infinitive, in <em>"look forward to"</em>, the 'to' is a true preposition. Prepositions require a gerund: <strong>meeting</strong>!
+            </div>
+          </div>
+        </div>
+
+        <!-- Question 3: Vocabulary & Nuance -->
+        <div class="quiz-card">
+          <div class="quiz-question-number">Question 3 of 5 · Advanced Vocabulary</div>
+          <h3 class="quiz-question-title">
+            "Which word best describes someone who is able to bounce back quickly from hardship and adversity?"
+          </h3>
+
+          <div class="quiz-options">
+            <!-- Option A (Correct) -->
+            <input type="radio" name="q3" id="q3-a" class="quiz-option-radio is-correct">
+            <label for="q3-a" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              A) Resilient
+            </label>
+
+            <!-- Option B (Wrong) -->
+            <input type="radio" name="q3" id="q3-b" class="quiz-option-radio is-wrong">
+            <label for="q3-b" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              B) Ubiquitous
+            </label>
+
+            <!-- Option C (Wrong) -->
+            <input type="radio" name="q3" id="q3-c" class="quiz-option-radio is-wrong">
+            <label for="q3-c" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              C) Candid
+            </label>
+
+            <!-- Option D (Wrong) -->
+            <input type="radio" name="q3" id="q3-d" class="quiz-option-radio is-wrong">
+            <label for="q3-d" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              D) Pragmatic
+            </label>
+
+            <div class="quiz-feedback feedback-correct">
+              🎉 <strong>Excellent!</strong> <strong>Resilient</strong> (/rɪˈzɪl.jənt/) means able to withstand or recover quickly from difficult conditions. (<em>Ubiquitous</em> means everywhere; <em>Candid</em> means frank/honest; <em>Pragmatic</em> means practical).
+            </div>
+
+            <div class="quiz-feedback feedback-wrong">
+              ❌ <strong>Try reviewing our Vocabulary Studio!</strong> The correct word is <strong>Resilient</strong>. (Remember the spring metaphor from our Flashcard lesson!).
+            </div>
+          </div>
+        </div>
+
+        <!-- Question 4: Common ESL Mistake Identification -->
+        <div class="quiz-card">
+          <div class="quiz-question-number">Question 4 of 5 · Syntax Accuracy</div>
+          <h3 class="quiz-question-title">
+            "Select the sentence that is grammatically and idiomatically CORRECT:"
+          </h3>
+
+          <div class="quiz-options">
+            <!-- Option A (Wrong) -->
+            <input type="radio" name="q4" id="q4-a" class="quiz-option-radio is-wrong">
+            <label for="q4-a" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              A) I am agree with your perspective on this strategy.
+            </label>
+
+            <!-- Option B (Wrong) -->
+            <input type="radio" name="q4" id="q4-b" class="quiz-option-radio is-wrong">
+            <label for="q4-b" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              B) He don't have enough time to review the lesson today.
+            </label>
+
+            <!-- Option C (Correct) -->
+            <input type="radio" name="q4" id="q4-c" class="quiz-option-radio is-correct">
+            <label for="q4-c" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              C) She has been working as a software architect for four years.
+            </label>
+
+            <!-- Option D (Wrong) -->
+            <input type="radio" name="q4" id="q4-d" class="quiz-option-radio is-wrong">
+            <label for="q4-d" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              D) We made a lot of exercises during yesterday's tutorial.
+            </label>
+
+            <div class="quiz-feedback feedback-correct">
+              🎉 <strong>Flawless grammar detection!</strong> Option C correctly applies the <strong>Present Perfect Continuous</strong> with <em>"for four years"</em>. <br>
+              Errors in other options: A uses <em>"am agree"</em> (should be <em>"I agree"</em>); B uses <em>"don't"</em> with <em>"he"</em> (should be <em>"doesn't"</em>); D uses <em>"made exercises"</em> (collocation should be <em>"did exercises"</em>).
+            </div>
+
+            <div class="quiz-feedback feedback-wrong">
+              ❌ <strong>Check closely:</strong> In English, <em>"agree"</em> is a verb (not adjective), <em>"he"</em> requires <em>"doesn't"</em>, and we <em>"do exercises"</em>, not <em>"make exercises"</em>. Sentence C is the only fully correct one!
+            </div>
+          </div>
+        </div>
+
+        <!-- Question 5: Idioms in Context -->
+        <div class="quiz-card">
+          <div class="quiz-question-number">Question 5 of 5 · Natural Idioms</div>
+          <h3 class="quiz-question-title">
+            "When someone says: 'I finally decided to bite the bullet and resign from my job,' what do they mean?"
+          </h3>
+
+          <div class="quiz-options">
+            <!-- Option A (Wrong) -->
+            <input type="radio" name="q5" id="q5-a" class="quiz-option-radio is-wrong">
+            <label for="q5-a" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              A) They acted violently in the workplace.
+            </label>
+
+            <!-- Option B (Correct) -->
+            <input type="radio" name="q5" id="q5-b" class="quiz-option-radio is-correct">
+            <label for="q5-b" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              B) They forced themselves to take a difficult or unpleasant action they had been putting off.
+            </label>
+
+            <!-- Option C (Wrong) -->
+            <input type="radio" name="q5" id="q5-c" class="quiz-option-radio is-wrong">
+            <label for="q5-c" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              C) They made a fortunate mistake by total coincidence.
+            </label>
+
+            <!-- Option D (Wrong) -->
+            <input type="radio" name="q5" id="q5-d" class="quiz-option-radio is-wrong">
+            <label for="q5-d" class="quiz-option-label">
+              <span class="option-indicator"></span>
+              D) They decided to postpone the decision until next month.
+            </label>
+
+            <div class="quiz-feedback feedback-correct">
+              🎉 <strong>Bullseye!</strong> <strong>"To bite the bullet"</strong> originates from historic military times and metaphorically means to face a difficult reality or complete an unavoidable tough task with resilience.
+            </div>
+
+            <div class="quiz-feedback feedback-wrong">
+              ❌ <strong>Idiom check:</strong> "Bite the bullet" means accepting a painful or difficult necessity courageously. Option B is the accurate definition!
+            </div>
+          </div>
+        </div>
+
+        <!-- CEFR Placement Guide Banner -->
+        <div class="card card-highlight" style="padding: 2rem; margin-top: 2.5rem; text-align: center;">
+          <h3 style="font-size: 1.45rem; color: #ffffff; margin-bottom: 0.5rem;">Estimated CEFR Level Benchmark</h3>
+          <p style="font-size: 0.9375rem; color: var(--text-secondary); margin-bottom: 1.5rem;">
+            Assess your results across these five core questions:
+          </p>
+
+          <div class="grid grid-3" style="text-align: left; gap: 1rem;">
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <span class="badge tag-beginner">1–2 Correct</span>
+              <div style="font-weight: 700; color: #ffffff; margin: 0.35rem 0;">A1–A2 Elementary</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">Focus on basic tenses and everyday situational sentence patterns.</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <span class="badge tag-intermediate">3–4 Correct</span>
+              <div style="font-weight: 700; color: #ffffff; margin: 0.35rem 0;">B1–B2 Intermediate</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">Solid grasp of syntax. Expand natural idioms and complex collocations.</div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <span class="badge tag-advanced">5 Correct</span>
+              <div style="font-weight: 700; color: #ffffff; margin: 0.35rem 0;">C1–C2 Advanced</div>
+              <div style="font-size: 0.8125rem; color: var(--text-muted);">High precision! Ready for nuanced professional discourse and academic essays.</div>
+            </div>
+          </div>
+
+          <div style="display: flex; gap: 1rem; justify-content: center; margin-top: 2rem; flex-wrap: wrap;">
+            <a href="progress.html" class="btn btn-primary">Track Your Streak in Progress &rarr;</a>
+            <button type="reset" class="btn btn-secondary">Try Quiz Again</button>
+          </div>
+        </div>
+
+      </form>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <span>Lingua</span>AI
+          </a>
+          <p>
+            An ultra-modern, student-friendly AI English learning ecosystem crafted with clean HTML5 & CSS3. Helping global students build confident English fluency.
+          </p>
+          <div class="footer-badge">
+            <span class="footer-badge-dot"></span> 100% Pure HTML5 & CSS3 Platform
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Study Labs</h4>
+          <div class="footer-links">
+            <a href="vocabulary.html">Vocabulary Flashcards</a>
+            <a href="grammar.html">Grammar Studio</a>
+            <a href="sentences.html">Daily Sentences</a>
+            <a href="speaking.html">Speaking Practice</a>
+            <a href="reading.html">Reading Room</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Tools & Tests</h4>
+          <div class="footer-links">
+            <a href="quiz.html">Interactive Quiz</a>
+            <a href="progress.html">Study Streak Tracker</a>
+            <a href="about.html">CEFR Framework (A1-C2)</a>
+            <a href="about.html#methodology">AI Study Methodology</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Platform & Help</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Support</a>
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#community">Student Community</a>
+            <a href="index.html">Return to Top</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 LinguaAI English Learning. Built with pure HTML & CSS for students worldwide.</div>
+        <div class="footer-chips">
+          <span class="cefr-chip">A1 Beginner</span>
+          <span class="cefr-chip">A2 Elementary</span>
+          <span class="cefr-chip">B1 Intermediate</span>
+          <span class="cefr-chip">B2 Upper</span>
+          <span class="cefr-chip">C1 Advanced</span>
+          <span class="cefr-chip">C2 Mastery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Master native English pronunciation, IPA phonetics, tricky minimal pairs (/θ/ vs /ð/), rhythmic tongue twisters, and conversation roleplays.">
+  <title>Speaking Practice & Pronunciation Lab | LinguaAI</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Sticky Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo" aria-label="LinguaAI Home">
+        <div class="brand-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/>
+            <path d="M12 6v6l4 2"/>
+          </svg>
+        </div>
+        <span>Lingua</span>AI
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle-input" aria-label="Toggle navigation menu">
+      <label for="nav-toggle" class="nav-toggle-btn" aria-label="Menu button">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="vocabulary.html" class="nav-link">Vocabulary</a>
+        <a href="grammar.html" class="nav-link">Grammar</a>
+        <a href="sentences.html" class="nav-link">Daily Sentences</a>
+        <a href="speaking.html" class="nav-link active">Speaking</a>
+        <a href="reading.html" class="nav-link">Reading</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="reading.html" class="btn btn-primary btn-sm">Reading Lab</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section Header -->
+    <section class="section-sm" style="background: radial-gradient(circle at 50% 0%, rgba(245, 158, 11, 0.15) 0%, transparent 70%); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container" style="text-align: center; max-width: 800px; padding-top: 2rem; padding-bottom: 2rem;">
+        <span class="section-tag">Articulation & Rhythm</span>
+        <h1 class="section-title">Speaking & Pronunciation Lab</h1>
+        <p class="section-description">
+          Speak with clarity, musical rhythm, and confidence. Master the International Phonetic Alphabet (IPA), connected speech linking, and dialogue scripts.
+        </p>
+      </div>
+    </section>
+
+    <!-- IPA Minimal Pairs Grid -->
+    <section class="container section">
+      <div class="section-header">
+        <span class="section-tag">Mouth Articulation</span>
+        <h2 class="section-title">The Tricky Sound Pairs (Minimal Pairs)</h2>
+        <p class="section-description">
+          Mispronouncing these sounds can completely alter word meanings. Study the mouth position and practice the target word contrasts.
+        </p>
+      </div>
+
+      <div class="grid grid-2">
+        <!-- Pair 1: /θ/ vs /ð/ -->
+        <div class="card card-highlight">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <span class="badge badge-cyan">Voiceless vs. Voiced 'TH'</span>
+            <span style="font-size: 0.75rem; color: var(--text-dim);">Tongue between teeth</span>
+          </div>
+
+          <div class="grid grid-2" style="gap: 1rem; margin-bottom: 1rem;">
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div class="phonetic-symbol">/θ/</div>
+              <div style="font-weight: 700; font-size: 0.875rem; color: #ffffff;">Voiceless TH (Air only)</div>
+              <p style="font-size: 0.8125rem; color: var(--text-muted); margin: 0.35rem 0;">No vocal cord vibration. Pure hiss.</p>
+              <div style="font-size: 0.875rem; color: var(--accent-cyan); font-weight: 600;">
+                Think · Breath · Three · Path
+              </div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div class="phonetic-symbol" style="color: var(--accent-purple);">/ð/</div>
+              <div style="font-weight: 700; font-size: 0.875rem; color: #ffffff;">Voiced TH (Vocal buzz)</div>
+              <p style="font-size: 0.8125rem; color: var(--text-muted); margin: 0.35rem 0;">Vocal cords vibrate like a motor.</p>
+              <div style="font-size: 0.875rem; color: var(--accent-purple); font-weight: 600;">
+                This · Breathe · They · Father
+              </div>
+            </div>
+          </div>
+
+          <div style="font-size: 0.8125rem; color: var(--accent-amber);">
+            💡 <strong>Contrast Drill:</strong> "Breathe" (verb with /ð/) vs. "Breath" (noun with /θ/).
+          </div>
+        </div>
+
+        <!-- Pair 2: /iː/ vs /ɪ/ -->
+        <div class="card card-highlight">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1rem;">
+            <span class="badge badge-emerald">Long EE vs. Short I</span>
+            <span style="font-size: 0.75rem; color: var(--text-dim);">Smile vs. Relaxed jaw</span>
+          </div>
+
+          <div class="grid grid-2" style="gap: 1rem; margin-bottom: 1rem;">
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div class="phonetic-symbol" style="color: var(--accent-emerald);">/iː/</div>
+              <div style="font-weight: 700; font-size: 0.875rem; color: #ffffff;">Long Tense 'EE'</div>
+              <p style="font-size: 0.8125rem; color: var(--text-muted); margin: 0.35rem 0;">Mouth wide in a smile, lips tense.</p>
+              <div style="font-size: 0.875rem; color: var(--accent-emerald); font-weight: 600;">
+                Sheep · Reach · Heat · Feel
+              </div>
+            </div>
+
+            <div style="background: rgba(15, 23, 42, 0.6); padding: 1rem; border-radius: var(--radius-sm); border: 1px solid var(--border-subtle);">
+              <div class="phonetic-symbol" style="color: var(--accent-rose);">/ɪ/</div>
+              <div style="font-weight: 700; font-size: 0.875rem; color: #ffffff;">Short Relaxed 'IH'</div>
+              <p style="font-size: 0.8125rem; color: var(--text-muted); margin: 0.35rem 0;">Mouth neutral and tongue loose.</p>
+              <div style="font-size: 0.875rem; color: var(--accent-rose); font-weight: 600;">
+                Ship · Rich · Hit · Fill
+              </div>
+            </div>
+          </div>
+
+          <div style="font-size: 0.8125rem; color: var(--accent-amber);">
+            💡 <strong>Contrast Drill:</strong> "Don't sit on the sheep, board the ship!"
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tongue Twisters Arena -->
+    <section class="section" style="background: rgba(15, 23, 42, 0.4); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle);">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Muscle Memory Drills</span>
+          <h2 class="section-title">Tongue Twister Challenges</h2>
+          <p class="section-description">
+            Actors and news anchors use tongue twisters daily to warm up facial muscles and prevent slurring. Repeat each 3 times at increasing speeds!
+          </p>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- Twister 1 -->
+          <div class="card">
+            <span class="badge tag-beginner" style="align-self: flex-start; margin-bottom: 0.75rem;">Level 1 · S & SH Warmup</span>
+            <h3 style="font-size: 1.15rem; color: #ffffff; line-height: 1.5; margin-bottom: 1rem;">
+              "She sells seashells on the seashore, and the shells she sells are seashells for sure."
+            </h3>
+            <p style="font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 1rem;">
+              Focus: Clean transition between the smooth alveolar /s/ and the round postalveolar /ʃ/.
+            </p>
+            <div style="font-size: 0.75rem; color: var(--accent-cyan); font-weight: 600;">
+              Target Speed: 3 repetitions in 10 seconds.
+            </div>
+          </div>
+
+          <!-- Twister 2 -->
+          <div class="card">
+            <span class="badge tag-intermediate" style="align-self: flex-start; margin-bottom: 0.75rem;">Level 2 · P Plosives</span>
+            <h3 style="font-size: 1.15rem; color: #ffffff; line-height: 1.5; margin-bottom: 1rem;">
+              "Peter Piper picked a peck of pickled peppers. Where's the peck of pickled peppers Peter Piper picked?"
+            </h3>
+            <p style="font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 1rem;">
+              Focus: Crisp burst of air from the lips on aspirated English /p/ sounds.
+            </p>
+            <div style="font-size: 0.75rem; color: var(--accent-amber); font-weight: 600;">
+              Target Speed: 3 repetitions in 12 seconds.
+            </div>
+          </div>
+
+          <!-- Twister 3 -->
+          <div class="card">
+            <span class="badge tag-advanced" style="align-self: flex-start; margin-bottom: 0.75rem;">Level 3 · The Master Challenge</span>
+            <h3 style="font-size: 1.15rem; color: #ffffff; line-height: 1.5; margin-bottom: 1rem;">
+              "The sixth sick sheik's sixth sheep's sick."
+            </h3>
+            <p style="font-size: 0.8125rem; color: var(--text-muted); margin-bottom: 1rem;">
+              Officially recognized by Guinness World Records as the most difficult tongue twister in the English language!
+            </p>
+            <div style="font-size: 0.75rem; color: var(--accent-rose); font-weight: 600;">
+              Target Speed: Clear articulation without pausing.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Guided Roleplay Scripts -->
+    <section class="container section">
+      <div class="section-header">
+        <span class="section-tag">Interactive Simulation</span>
+        <h2 class="section-title">Two-Way Conversation Scripts</h2>
+        <p class="section-description">
+          Practice speaking aloud! Read Persona A (AI Partner) and speak Persona B (Your Turn) with natural sentence stress.
+        </p>
+      </div>
+
+      <div class="card card-highlight" style="max-width: 800px; margin: 0 auto; padding: 2.25rem;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-subtle); padding-bottom: 1rem;">
+          <div>
+            <span class="badge badge-purple">Scenario</span>
+            <h3 style="font-size: 1.35rem; color: #ffffff; margin-top: 0.25rem;">Negotiating a Project Deadline with a Manager</h3>
+          </div>
+          <span style="font-size: 0.8125rem; color: var(--accent-emerald);">● Ready to Practice</span>
+        </div>
+
+        <div class="roleplay-script">
+          <!-- Turn 1 -->
+          <div class="script-line">
+            <div class="script-avatar ai">AI</div>
+            <div class="script-content">
+              <strong>Manager (AI):</strong> "Alex, we really need the marketing analytics ready by tomorrow noon. Can you deliver it?"
+            </div>
+          </div>
+
+          <!-- Turn 2 -->
+          <div class="script-line">
+            <div class="script-avatar user">YOU</div>
+            <div class="script-content" style="border-color: rgba(99, 102, 241, 0.4); background: rgba(99, 102, 241, 0.1);">
+              <strong>Your Line (Read Aloud):</strong><br>
+              "To be completely honest, rushing the dataset might compromise quality. Could we deliver the core summary tomorrow and the detailed audit by Thursday morning?"
+              <div class="script-tip">
+                🗣️ <em>Pronunciation Cue: Stress "compromise quality" and raise pitch gently at "Thursday morning?"</em>
+              </div>
+            </div>
+          </div>
+
+          <!-- Turn 3 -->
+          <div class="script-line">
+            <div class="script-avatar ai">AI</div>
+            <div class="script-content">
+              <strong>Manager (AI):</strong> "That sounds like a fair compromise. Let's make sure the core summary highlights the top three conversion channels."
+            </div>
+          </div>
+
+          <!-- Turn 4 -->
+          <div class="script-line">
+            <div class="script-avatar user">YOU</div>
+            <div class="script-content" style="border-color: rgba(99, 102, 241, 0.4); background: rgba(99, 102, 241, 0.1);">
+              <strong>Your Line (Read Aloud):</strong><br>
+              "Absolutely. I'll have the executive summary in your inbox by 11:30 AM tomorrow. Thank you for being flexible."
+              <div class="script-tip">
+                🗣️ <em>Cadence Tip: Pause slightly after "Absolutely" to project unshakeable composure.</em>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 1.5rem;">
+          <a href="reading.html" class="btn btn-outline">Next: Practice Graded Reading Passages &rarr;</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Site Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <div class="brand-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><path d="M12 6v6l4 2"/></svg>
+            </div>
+            <span>Lingua</span>AI
+          </a>
+          <p>
+            An ultra-modern, student-friendly AI English learning ecosystem crafted with clean HTML5 & CSS3. Helping global students build confident English fluency.
+          </p>
+          <div class="footer-badge">
+            <span class="footer-badge-dot"></span> 100% Pure HTML5 & CSS3 Platform
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Study Labs</h4>
+          <div class="footer-links">
+            <a href="vocabulary.html">Vocabulary Flashcards</a>
+            <a href="grammar.html">Grammar Studio</a>
+            <a href="sentences.html">Daily Sentences</a>
+            <a href="speaking.html">Speaking Practice</a>
+            <a href="reading.html">Reading Room</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Tools & Tests</h4>
+          <div class="footer-links">
+            <a href="quiz.html">Interactive Quiz</a>
+            <a href="progress.html">Study Streak Tracker</a>
+            <a href="about.html">CEFR Framework (A1-C2)</a>
+            <a href="about.html#methodology">AI Study Methodology</a>
+          </div>
+        </div>
+
+        <div class="footer-column">
+          <h4>Platform & Help</h4>
+          <div class="footer-links">
+            <a href="contact.html">Contact Support</a>
+            <a href="contact.html#faq">Frequently Asked Questions</a>
+            <a href="contact.html#community">Student Community</a>
+            <a href="index.html">Return to Top</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2026 LinguaAI English Learning. Built with pure HTML & CSS for students worldwide.</div>
+        <div class="footer-chips">
+          <span class="cefr-chip">A1 Beginner</span>
+          <span class="cefr-chip">A2 Elementary</span>
+          <span class="cefr-chip">B1 Intermediate</span>
+          <span class="cefr-chip">B2 Upper</span>
+          <span class="cefr-chip">C1 Advanced</span>
+          <span class="cefr-chip">C2 Mastery</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
